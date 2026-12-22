@@ -18,3 +18,10 @@ test('morning and evening presets bound timeline to dynamic transition windows',
  assert.deepEqual(applyRangeMode('2026-11-20',720,'morning',phases),{date:'2026-11-20',minute:290,min:290,max:411});
  assert.deepEqual(applyRangeMode('2026-11-21',30,'evening',phases),{date:'2026-11-20',minute:1330,min:1330,max:1509});
 });
+test('early morning Sunday evening preset resolves phases for shifted Saturday date',()=>{
+ const byDate={
+  '2026-11-21':{morning:{start:290,end:411},evening:{start:1330,end:1509}},
+  '2026-11-22':{morning:{start:290,end:411},evening:{start:1330,end:1456}},
+ };
+ assert.deepEqual(applyRangeMode('2026-11-22',30,'evening',d=>byDate[d]),{date:'2026-11-21',minute:1330,min:1330,max:1509});
+});
