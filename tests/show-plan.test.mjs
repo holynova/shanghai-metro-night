@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {buildShowPlan,nextShowStep,crossedCues} from '../dist/show-plan.mjs';
+import {buildShowPlan,computeTransitionPhases,nextShowStep,crossedCues} from '../dist/show-plan.mjs';
 test('film preserves simultaneous opening/closing transitions and crosses midnight',()=>{
  const edges=[{line:'1',id:1},{line:'1',id:2},{line:'2',id:3}];
  const plan=buildShowPlan('2026-11-20',edges,(e,date,minute)=>{const t=minute+(date==='2026-11-21'?1440:0);return {state:(e.id===1?t>=300&&t<900:e.id===2?t>=900&&t<1500:t>=310&&t<1400)?'open':'closed'};});
@@ -27,4 +27,26 @@ test('official Friday film shows all 14 lines opening and closing, including nex
  let minute=plan.start,steps=0;const visited=new Set();
  while(minute<plan.end){minute=nextShowStep(plan,minute).minute;visited.add(minute);steps++;assert(steps<1441);}
  for(const event of plan.events.slice(1))assert(visited.has(event.minute));
+ assert.equal(plan.phases.maxOpen,836);
+ assert.ok(plan.phases.morning.start<plan.phases.morning.end);
+ assert.ok(plan.phases.evening.start<plan.phases.evening.end);
+ assert.ok(plan.phases.plateau.start<plan.phases.plateau.end);
+ assert.ok(!plan.events.some(e=>e.minute>plan.phases.plateau.start&&e.minute<plan.phases.plateau.end));
+ assert.deepEqual(computeTransitionPhases('2026-11-20',edges),plan.phases);
+ let pMin=plan.phases.plateau.start,pSteps=0;
+ while(pMin<plan.phases.plateau.end){const step=nextShowStep(plan,pMin);pMin=step.minute;pSteps++;}
+ assert.ok(pSteps<=8,`Expected fast plateau skip, took ${pSteps} steps`);
+});
+
+test('Beijing film detects morning and evening transition phases across 1001 edges',async()=>{
+ const {cities}=await import('../dist/cities.mjs');
+ const bj=cities.beijing;
+ const plan=buildShowPlan('2026-12-22',bj.edges,bj.edgeInfo);
+ assert.equal(plan.phases.maxOpen,1001);
+ assert.equal(plan.phases.morning.firstOpen,271);
+ assert.equal(plan.phases.morning.allOpen,421);
+ assert.equal(plan.phases.evening.firstClose,1338);
+ assert.equal(plan.phases.evening.allClosed,1479);
+ assert.deepEqual(computeTransitionPhases('2026-12-22',bj.edges,bj.edgeInfo),plan.phases);
+ assert.ok(!plan.events.some(e=>e.minute>plan.phases.plateau.start&&e.minute<plan.phases.plateau.end));
 });
