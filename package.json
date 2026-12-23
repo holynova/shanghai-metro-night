@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "test": "node --test tests/*.test.mjs",
-    "build": "node scripts/import-official.mjs && python3 scripts/import-map.py && python3 scripts/import-beijing.py && node --check dist/app.mjs && node --check dist/schedule.mjs && node --check dist/cities.mjs",
+    "build": "node scripts/import-official.mjs && python3 scripts/import-map.py && python3 scripts/import-beijing.py && node --check dist/app.mjs && node --check dist/route-canvas.mjs && node --check dist/schedule.mjs && node --check dist/cities.mjs",
     "dev": "python3 -m http.server 5179 --directory dist",
     "deploy:check": "node scripts/deploy-shared.mjs --dry-run",
     "deploy": "node scripts/deploy-shared.mjs"
