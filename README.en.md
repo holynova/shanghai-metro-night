@@ -1,7 +1,7 @@
 <p align="right"><a href="README.md">中文</a></p>
 
 <p align="center">
-  <img src="./assets/readme/hero.svg" width="100%" alt="Shanghai & Beijing Metro Night — a first/last-train time map for Shanghai and Beijing subways">
+  <img src="./assets/readme/hero.svg" width="100%" alt="Metro Night — Shanghai first and last trains">
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@ Network service only changes meaningfully during **morning opening** (first depa
 <p align="center">
   <a href="./assets/demo-transitions.mp4">Watch 1280×800 HD Demo Video (MP4)</a>
   ·
-  <a href="./assets/guangzhou-transitions-vertical-60fps.mp4">Watch Guangzhou 1080×1920 60fps Vertical Video (MP4)</a>
+  <a href="./assets/guangzhou-original-60fps.mp4">Guangzhou morning and evening screen recording (1080×1920, 60 fps, 32.3 s)</a>
 </p>
 
 ## Screenshots
@@ -38,7 +38,7 @@ Network service only changes meaningfully during **morning opening** (first depa
   <img src="./assets/readme/screenshot-desktop.png" width="100%" alt="Desktop dark mode: Shanghai schematic with whisper-pill HUD, station label toggle, and bottom-right zoom pill">
 </p>
 
-| Beijing Subway (27 lines · 411 stations) | Transitions Film & Cues |
+| Beijing Subway (27 lines · 411 stations) | Guangzhou playback and line log |
 | --- | --- |
 | ![Beijing Subway](./assets/screenshot-beijing.png) | ![Transitions Film](./assets/screenshot-cinema.png) |
 
@@ -55,6 +55,7 @@ Network service only changes meaningfully during **morning opening** (first depa
 - **Whisper-pill HUD & station label toggle**: clutter-free frosted capsules on both desktop and mobile, one-tap station label show/hide (default on), and **Zen mode** (`Z`) for a pure map canvas.
 - **Natural zoom & auto-fit**: auto-fits the full network on load and city switch; supports mobile two-finger pinch, trackpad pinch / `Ctrl+wheel`, double-click zoom, keyboard `+`/`-`/`0`, and the subtle `− Fit +` zoom capsule.
 - **Transition presets & fast-forward film**: direct **Morning / Evening / Full Day** presets and **Return to Now** on both desktop and mobile, plus **Film mode** skipping the static daytime plateau.
+- **Line log and scrolling captions**: switch between the two during playback or hide them with ×. Each event shows the time and line, with a dot matching the route colour on the map.
 - **Data freshness & copyable AI update prompt**: visible collection dates and a one-click prompt ([UPDATE_PROMPT.md](./UPDATE_PROMPT.md)) to refresh official timetables and schematics with AI.
 
 ## About the Data

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {buildShowPlan,computeTransitionPhases,nextShowStep,crossedCues} from '../dist/show-plan.mjs';
+import {buildShowPlan,computeTransitionPhases,nextShowStep,crossedCues,lineChanges} from '../dist/show-plan.mjs';
 test('film preserves simultaneous opening/closing transitions and crosses midnight',()=>{
  const edges=[{line:'1',id:1},{line:'1',id:2},{line:'2',id:3}];
  const plan=buildShowPlan('2026-11-20',edges,(e,date,minute)=>{const t=minute+(date==='2026-11-21'?1440:0);return {state:(e.id===1?t>=300&&t<900:e.id===2?t>=900&&t<1500:t>=310&&t<1400)?'open':'closed'};});
@@ -62,4 +62,14 @@ test('Guangzhou film detects morning and evening transition phases across 790 ed
  assert.equal(plan.phases.evening.allClosed,1463);
  assert.deepEqual(computeTransitionPhases('2026-12-25',gz.edges,gz.edgeInfo),plan.phases);
  assert.ok(!plan.events.some(e=>e.minute>plan.phases.plateau.start&&e.minute<plan.phases.plateau.end));
+});
+
+test('playback log keeps simultaneous lines separate and reports partial closure once',()=>{
+ const notified=new Set();
+ const changes=(prev,next,m)=>lineChanges(prev,next,m,notified).map(c=>[c.line,c.kind]);
+ assert.deepEqual(changes(null,{A:0,B:0},359),[]);
+ assert.deepEqual(changes({A:0,B:0},{A:3,B:1},360),[['A','open'],['B','open']]);
+ assert.deepEqual(changes({A:3,B:1},{A:2,B:0},1360),[['A','closing'],['B','closed']]);
+ assert.deepEqual(changes({A:2},{A:1},1380),[]);
+ assert.deepEqual(changes({A:1},{A:0},1448),[['A','closed']]);
 });

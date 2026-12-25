@@ -1,7 +1,7 @@
 <p align="right"><a href="README.en.md">English</a></p>
 
 <p align="center">
-  <img src="./assets/readme/hero.svg" width="100%" alt="末班之后 Shanghai & Beijing Metro Night — 沪京双城地铁双向首末班时间地图">
+  <img src="./assets/readme/hero.svg" width="100%" alt="末班之后 · 上海地铁首末班时间地图示例">
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
 <p align="center">
   <a href="./assets/demo-transitions.mp4">观看高清 1280×800 演示视频 (MP4)</a>
   ·
-  <a href="./assets/guangzhou-transitions-vertical-60fps.mp4">观看广州竖屏 1080×1920 60fps 演示视频 (MP4)</a>
+  <a href="./assets/guangzhou-original-60fps.mp4">广州地铁早晚原始录屏（1080×1920，60 fps，32.3 秒）</a>
 </p>
 
 ## 截图预览
@@ -38,7 +38,7 @@
   <img src="./assets/readme/screenshot-desktop.png" width="100%" alt="桌面端上海深色全图：极简胶囊 HUD、站名开关与右下缩放胶囊">
 </p>
 
-| 北京地铁全图（27 线 · 411 站） | 重点放映与弹幕播报 |
+| 北京地铁全图（27 线 · 411 站） | 广州地铁放映与线路日志 |
 | --- | --- |
 | ![北京地铁全图](./assets/screenshot-beijing.png) | ![重点放映](./assets/screenshot-cinema.png) |
 
@@ -54,7 +54,8 @@
 - **列车波前扫光动画**：线路层由视口级 Canvas 2D 驱动，开线沿真实弯曲轨道向前扫亮、收车沿始发方向退去，兼顾 60fps 流畅度与像素级站名对齐。
 - **极简胶囊 HUD 与站名开关**：大屏与移动端统一采用无大卡片的轻透明胶囊；右上「站名」一键切换站名显示/隐藏（默认显示）；按 `Z` 或点击「禅」进入纯净禅模式。
 - **自然缩放与全图自适应**：打开与切换城市自动适配全网；支持双指捏合、`Ctrl+滚轮`、双击地图、键盘 `+`/`-`/`0` 以及右下角 `− 全图 +` 微胶囊缩放。
-- **两段变化预设与快进放映**：大屏与移动端均提供「早间 / 夜间 / 全天」预设及「回现在」按钮；「放映」自动快进跳过平稳白天并带线路弹幕播报。
+- **两段变化预设与快进放映**：大屏与移动端均提供「早间 / 夜间 / 全天」预设及「回现在」按钮；「放映」自动跳过白天的平稳时段。
+- **线路日志与弹幕**：播放时在右上角切换显示方式，或点击 × 隐藏提示。每条记录标明时间、线路和开线或收车状态，色点与地图配色一致。
 - **数据采集核验与一键 AI 更新**：界面展示数据采集日期，说明面板与 [UPDATE_PROMPT.md](./UPDATE_PROMPT.md) 内置完整提示词，一键复制交给 AI 即可拉取最新官网数据。
 
 ## 数据说明
