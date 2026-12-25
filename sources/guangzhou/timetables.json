@@ -1,0 +1,7218 @@
+{
+  "source": "https://apis.gzmtr.com/app-map/serviceTime/list/{station}",
+  "retrieved": "2026-12-25",
+  "stations": {
+    "一德路": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:09",
+        "stationName": "一德路",
+        "endTime": "23:41"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:16",
+        "stationName": "一德路",
+        "endTime": "23:06"
+      }
+    ],
+    "万胜围": [
+      {
+        "toStationName": "黄村",
+        "lineCn": "四号线",
+        "startTime": "06:13",
+        "stationName": "万胜围",
+        "endTime": "23:33"
+      },
+      {
+        "toStationName": "南沙客运港",
+        "lineCn": "四号线",
+        "startTime": "06:07",
+        "stationName": "万胜围",
+        "endTime": "23:22"
+      },
+      {
+        "toStationName": "滘心",
+        "lineCn": "八号线",
+        "startTime": "06:10",
+        "stationName": "万胜围",
+        "endTime": "23:00"
+      }
+    ],
+    "万顷沙": [
+      {
+        "toStationName": "冼村",
+        "lineCn": "十八号线",
+        "startTime": "06:00",
+        "stationName": "万顷沙",
+        "endTime": "22:30"
+      }
+    ],
+    "三元里": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "二号线",
+        "startTime": "06:10",
+        "stationName": "三元里",
+        "endTime": "23:49"
+      },
+      {
+        "toStationName": "嘉禾望岗",
+        "lineCn": "二号线",
+        "startTime": "06:10",
+        "stationName": "三元里",
+        "endTime": "00:05"
+      }
+    ],
+    "三溪": [
+      {
+        "toStationName": "文冲",
+        "lineCn": "五号线",
+        "startTime": "06:20",
+        "stationName": "三溪",
+        "endTime": "00:13",
+        "mergeSTId": 363
+      },
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:03",
+        "stationName": "三溪",
+        "endTime": "23:04"
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:20",
+        "stationName": "三溪",
+        "endTime": "23:44"
+      }
+    ],
+    "上步": [
+      {
+        "toStationName": "万胜围",
+        "lineCn": "八号线",
+        "startTime": "06:13",
+        "stationName": "上步",
+        "endTime": "23:13"
+      },
+      {
+        "toStationName": "滘心",
+        "lineCn": "八号线",
+        "startTime": "06:16",
+        "stationName": "上步",
+        "endTime": "23:43"
+      }
+    ],
+    "上涌": [
+      {
+        "toStationName": "大塘(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:05",
+        "stationName": "上涌",
+        "endTime": "00:06",
+        "mergeSTId": 50
+      },
+      {
+        "toStationName": "逸景路(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:04",
+        "stationName": "上涌",
+        "endTime": "23:04",
+        "mergeSTId": 455
+      },
+      {
+        "toStationName": "大塘(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:05",
+        "stationName": "上涌",
+        "endTime": "22:51"
+      },
+      {
+        "toStationName": "逸景路(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:04",
+        "stationName": "上涌",
+        "endTime": "21:49"
+      }
+    ],
+    "世纪莲": [
+      {
+        "toStationName": "沥滘",
+        "lineCn": "广佛线",
+        "startTime": "06:04",
+        "stationName": "世纪莲",
+        "endTime": "22:34"
+      },
+      {
+        "toStationName": "新城东",
+        "lineCn": "广佛线",
+        "startTime": "06:25",
+        "stationName": "世纪莲",
+        "endTime": "23:53"
+      }
+    ],
+    "东圃": [
+      {
+        "toStationName": "文冲",
+        "lineCn": "五号线",
+        "startTime": "06:18",
+        "stationName": "东圃",
+        "endTime": "00:10",
+        "mergeSTId": 363
+      },
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:04",
+        "stationName": "东圃",
+        "endTime": "23:06"
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:18",
+        "stationName": "东圃",
+        "endTime": "23:42"
+      }
+    ],
+    "东山口": [
+      {
+        "toStationName": "西塱",
+        "lineCn": "一号线",
+        "startTime": "06:18",
+        "stationName": "东山口",
+        "endTime": "23:39"
+      },
+      {
+        "toStationName": "广州东站",
+        "lineCn": "一号线",
+        "startTime": "06:16",
+        "stationName": "东山口",
+        "endTime": "23:16"
+      },
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:17",
+        "stationName": "东山口",
+        "endTime": "23:31"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:21",
+        "stationName": "东山口",
+        "endTime": "23:16"
+      }
+    ],
+    "东平": [
+      {
+        "toStationName": "沥滘",
+        "lineCn": "广佛线",
+        "startTime": "06:02",
+        "stationName": "东平",
+        "endTime": "22:32"
+      },
+      {
+        "toStationName": "新城东",
+        "lineCn": "广佛线",
+        "startTime": "06:27",
+        "stationName": "东平",
+        "endTime": "23:56"
+      },
+      {
+        "toStationName": "顺德学院站",
+        "lineCn": "佛山地铁3号线",
+        "startTime": "06:10",
+        "stationName": "东平",
+        "endTime": "23:40"
+      },
+      {
+        "toStationName": "佛山大学",
+        "lineCn": "佛山地铁3号线",
+        "startTime": "06:08",
+        "stationName": "东平",
+        "endTime": "23:29"
+      }
+    ],
+    "东晓南": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "二号线",
+        "startTime": "06:28",
+        "stationName": "东晓南",
+        "endTime": "00:10"
+      },
+      {
+        "toStationName": "嘉禾望岗",
+        "lineCn": "二号线",
+        "startTime": "06:15",
+        "stationName": "东晓南",
+        "endTime": "23:44"
+      },
+      {
+        "toStationName": "西塱",
+        "lineCn": "十号线",
+        "startTime": "06:17",
+        "stationName": "东晓南",
+        "endTime": "23:49"
+      },
+      {
+        "toStationName": "杨箕东",
+        "lineCn": "十号线",
+        "startTime": "06:12",
+        "stationName": "东晓南",
+        "endTime": "23:11"
+      }
+    ],
+    "东沙": [
+      {
+        "toStationName": "西塱",
+        "lineCn": "十号线",
+        "startTime": "06:24",
+        "stationName": "东沙",
+        "endTime": "23:56"
+      },
+      {
+        "toStationName": "杨箕东",
+        "lineCn": "十号线",
+        "startTime": "06:05",
+        "stationName": "东沙",
+        "endTime": "23:05"
+      }
+    ],
+    "东涌": [
+      {
+        "toStationName": "黄村",
+        "lineCn": "四号线",
+        "startTime": "06:10",
+        "stationName": "东涌",
+        "endTime": "23:01"
+      },
+      {
+        "toStationName": "南沙客运港",
+        "lineCn": "四号线",
+        "startTime": "06:07",
+        "stationName": "东涌",
+        "endTime": "23:54"
+      }
+    ],
+    "东湖": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:02",
+        "stationName": "东湖",
+        "endTime": "23:33"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:19",
+        "stationName": "东湖",
+        "endTime": "23:14"
+      },
+      {
+        "toStationName": "西塱",
+        "lineCn": "十号线",
+        "startTime": "06:20",
+        "stationName": "东湖",
+        "endTime": "23:40"
+      },
+      {
+        "toStationName": "杨箕东",
+        "lineCn": "十号线",
+        "startTime": "06:21",
+        "stationName": "东湖",
+        "endTime": "23:21"
+      }
+    ],
+    "东风": [
+      {
+        "toStationName": "乐嘉路",
+        "lineCn": "十四号线",
+        "startTime": "06:00",
+        "stationName": "东风",
+        "endTime": "22:35"
+      }
+    ],
+    "中医药大学": [
+      {
+        "toStationName": "梓元岗(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:04",
+        "stationName": "中医药大学",
+        "endTime": "23:28",
+        "mergeSTId": 448
+      },
+      {
+        "toStationName": "大金钟路(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:05",
+        "stationName": "中医药大学",
+        "endTime": "23:42",
+        "mergeSTId": 446
+      },
+      {
+        "toStationName": "梓元岗(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:04",
+        "stationName": "中医药大学",
+        "endTime": "22:13"
+      },
+      {
+        "toStationName": "大金钟路(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:05",
+        "stationName": "中医药大学",
+        "endTime": "22:27"
+      }
+    ],
+    "中大": [
+      {
+        "toStationName": "万胜围",
+        "lineCn": "八号线",
+        "startTime": "06:10",
+        "stationName": "中大",
+        "endTime": "23:40"
+      },
+      {
+        "toStationName": "滘心",
+        "lineCn": "八号线",
+        "startTime": "06:09",
+        "stationName": "中大",
+        "endTime": "23:14"
+      }
+    ],
+    "中大南门": [
+      {
+        "toStationName": "西塱",
+        "lineCn": "十号线",
+        "startTime": "06:25",
+        "stationName": "中大南门",
+        "endTime": "23:45"
+      },
+      {
+        "toStationName": "杨箕东",
+        "lineCn": "十号线",
+        "startTime": "06:16",
+        "stationName": "中大南门",
+        "endTime": "23:15"
+      }
+    ],
+    "中山八": [
+      {
+        "toStationName": "文冲",
+        "lineCn": "五号线",
+        "startTime": "06:19",
+        "stationName": "中山八",
+        "endTime": "23:34",
+        "mergeSTId": 363
+      },
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:16",
+        "stationName": "中山八",
+        "endTime": "23:44"
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:19",
+        "stationName": "中山八",
+        "endTime": "23:04"
+      },
+      {
+        "toStationName": "如意坊(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:15",
+        "stationName": "中山八",
+        "endTime": "22:24"
+      },
+      {
+        "toStationName": "彩虹桥(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:16",
+        "stationName": "中山八",
+        "endTime": "22:16"
+      },
+      {
+        "toStationName": "如意坊(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:15",
+        "stationName": "中山八",
+        "endTime": "23:39",
+        "mergeSTId": 146
+      },
+      {
+        "toStationName": "彩虹桥(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:16",
+        "stationName": "中山八",
+        "endTime": "23:31",
+        "mergeSTId": 331
+      }
+    ],
+    "中新": [
+      {
+        "toStationName": "增城广场",
+        "lineCn": "二十一号线",
+        "startTime": "06:15",
+        "stationName": "中新",
+        "endTime": "23:49"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "二十一号线",
+        "startTime": "06:07",
+        "stationName": "中新",
+        "endTime": "22:56"
+      }
+    ],
+    "乐嘉路": [
+      {
+        "toStationName": "东风",
+        "lineCn": "十四号线",
+        "startTime": "06:00",
+        "stationName": "乐嘉路",
+        "endTime": "22:50"
+      }
+    ],
+    "二沙岛": [
+      {
+        "toStationName": "大学城南",
+        "lineCn": "十二号线（二沙岛-大学城南）",
+        "startTime": "06:00",
+        "stationName": "二沙岛",
+        "endTime": "23:38"
+      }
+    ],
+    "云台花园": [
+      {
+        "toStationName": "大金钟路(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:00",
+        "stationName": "云台花园",
+        "endTime": "23:22",
+        "mergeSTId": 446
+      },
+      {
+        "toStationName": "沙河(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:10",
+        "stationName": "云台花园",
+        "endTime": "23:47",
+        "mergeSTId": 154
+      },
+      {
+        "toStationName": "大金钟路(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:00",
+        "stationName": "云台花园",
+        "endTime": "22:07"
+      },
+      {
+        "toStationName": "沙河(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:10",
+        "stationName": "云台花园",
+        "endTime": "22:32"
+      }
+    ],
+    "云霄路": [
+      {
+        "toStationName": "东风",
+        "lineCn": "十四号线",
+        "startTime": "06:01",
+        "stationName": "云霄路",
+        "endTime": "22:51"
+      },
+      {
+        "toStationName": "乐嘉路",
+        "lineCn": "十四号线",
+        "startTime": "06:11",
+        "stationName": "云霄路",
+        "endTime": "23:40"
+      }
+    ],
+    "五凤": [
+      {
+        "toStationName": "西塱",
+        "lineCn": "十号线",
+        "startTime": "06:15",
+        "stationName": "五凤",
+        "endTime": "23:47"
+      },
+      {
+        "toStationName": "杨箕东",
+        "lineCn": "十号线",
+        "startTime": "06:14",
+        "stationName": "五凤",
+        "endTime": "23:14"
+      },
+      {
+        "toStationName": "逸景路(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:02",
+        "stationName": "五凤",
+        "endTime": "00:02",
+        "mergeSTId": 455
+      },
+      {
+        "toStationName": "江泰路(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:07",
+        "stationName": "五凤",
+        "endTime": "23:07",
+        "mergeSTId": 35
+      },
+      {
+        "toStationName": "逸景路(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:02",
+        "stationName": "五凤",
+        "endTime": "22:47"
+      },
+      {
+        "toStationName": "江泰路(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:07",
+        "stationName": "五凤",
+        "endTime": "21:52"
+      }
+    ],
+    "五山": [
+      {
+        "toStationName": "天河客运站",
+        "lineCn": "三号线",
+        "startTime": "06:27",
+        "stationName": "五山",
+        "endTime": "23:35"
+      },
+      {
+        "toStationName": "海傍",
+        "lineCn": "三号线",
+        "startTime": "06:13",
+        "stationName": "五山",
+        "endTime": "23:32"
+      }
+    ],
+    "五羊邨": [
+      {
+        "toStationName": "文冲",
+        "lineCn": "五号线",
+        "startTime": "06:18",
+        "stationName": "五羊邨",
+        "endTime": "23:54",
+        "mergeSTId": 363
+      },
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:13",
+        "stationName": "五羊邨",
+        "endTime": "23:23"
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:18",
+        "stationName": "五羊邨",
+        "endTime": "23:25"
+      },
+      {
+        "toStationName": "西塱",
+        "lineCn": "十号线",
+        "startTime": "06:16",
+        "stationName": "五羊邨",
+        "endTime": "23:36"
+      },
+      {
+        "toStationName": "杨箕东",
+        "lineCn": "十号线",
+        "startTime": "06:25",
+        "stationName": "五羊邨",
+        "endTime": "23:25"
+      }
+    ],
+    "京溪南方医院": [
+      {
+        "toStationName": "体育西路",
+        "lineCn": "三北线",
+        "startTime": "06:11",
+        "stationName": "京溪南方医院",
+        "endTime": "23:43"
+      },
+      {
+        "toStationName": "机场北（T2）",
+        "lineCn": "三北线",
+        "startTime": "06:12",
+        "stationName": "京溪南方医院",
+        "endTime": "23:41"
+      }
+    ],
+    "亭岗": [
+      {
+        "toStationName": "万胜围",
+        "lineCn": "八号线",
+        "startTime": "06:02",
+        "stationName": "亭岗",
+        "endTime": "23:02"
+      },
+      {
+        "toStationName": "滘心",
+        "lineCn": "八号线",
+        "startTime": "06:27",
+        "stationName": "亭岗",
+        "endTime": "23:54"
+      }
+    ],
+    "人和": [
+      {
+        "toStationName": "体育西路",
+        "lineCn": "三北线",
+        "startTime": "06:08",
+        "stationName": "人和",
+        "endTime": "23:22"
+      },
+      {
+        "toStationName": "机场北（T2）",
+        "lineCn": "三北线",
+        "startTime": "06:10",
+        "stationName": "人和",
+        "endTime": "00:02"
+      }
+    ],
+    "从化客运站": [
+      {
+        "toStationName": "东风",
+        "lineCn": "十四号线",
+        "startTime": "06:22",
+        "stationName": "从化客运站",
+        "endTime": "23:52"
+      },
+      {
+        "toStationName": "乐嘉路",
+        "lineCn": "十四号线",
+        "startTime": "06:03",
+        "stationName": "从化客运站",
+        "endTime": "22:38"
+      }
+    ],
+    "仙涌": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:18",
+        "stationName": "仙涌",
+        "endTime": "23:32"
+      },
+      {
+        "toStationName": "南庄",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:10",
+        "stationName": "仙涌",
+        "endTime": "23:40"
+      }
+    ],
+    "会江": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "二号线",
+        "startTime": "06:23",
+        "stationName": "会江",
+        "endTime": "00:20"
+      },
+      {
+        "toStationName": "嘉禾望岗",
+        "lineCn": "二号线",
+        "startTime": "06:05",
+        "stationName": "会江",
+        "endTime": "23:35"
+      }
+    ],
+    "低涌": [
+      {
+        "toStationName": "黄村",
+        "lineCn": "四号线",
+        "startTime": "06:14",
+        "stationName": "低涌",
+        "endTime": "23:05"
+      },
+      {
+        "toStationName": "南沙客运港",
+        "lineCn": "四号线",
+        "startTime": "06:21",
+        "stationName": "低涌",
+        "endTime": "23:50"
+      }
+    ],
+    "体育中心": [
+      {
+        "toStationName": "西塱",
+        "lineCn": "一号线",
+        "startTime": "06:12",
+        "stationName": "体育中心",
+        "endTime": "23:32"
+      },
+      {
+        "toStationName": "广州东站",
+        "lineCn": "一号线",
+        "startTime": "06:22",
+        "stationName": "体育中心",
+        "endTime": "23:22"
+      }
+    ],
+    "体育中心南": [
+      {
+        "toStationName": "广州塔",
+        "lineCn": "APM",
+        "startTime": "07:02",
+        "stationName": "体育中心南",
+        "endTime": "23:31"
+      },
+      {
+        "toStationName": "林和西",
+        "lineCn": "APM",
+        "startTime": "07:09",
+        "stationName": "体育中心南",
+        "endTime": "23:38"
+      }
+    ],
+    "体育西路": [
+      {
+        "toStationName": "西塱",
+        "lineCn": "一号线",
+        "startTime": "06:14",
+        "stationName": "体育西路",
+        "endTime": "23:34"
+      },
+      {
+        "toStationName": "广州东站",
+        "lineCn": "一号线",
+        "startTime": "06:20",
+        "stationName": "体育西路",
+        "endTime": "23:20"
+      },
+      {
+        "toStationName": "机场北（T2）",
+        "lineCn": "三北线",
+        "startTime": "06:00",
+        "stationName": "体育西路",
+        "endTime": "23:30"
+      },
+      {
+        "toStationName": "天河客运站",
+        "lineCn": "三号线",
+        "startTime": "06:17",
+        "stationName": "体育西路",
+        "endTime": "23:25"
+      },
+      {
+        "toStationName": "海傍",
+        "lineCn": "三号线",
+        "startTime": "06:12",
+        "stationName": "体育西路",
+        "endTime": "23:42"
+      }
+    ],
+    "何棠下": [
+      {
+        "toStationName": "新和",
+        "lineCn": "十四号线(知识城)",
+        "startTime": "06:09",
+        "stationName": "何棠下",
+        "endTime": "22:59"
+      },
+      {
+        "toStationName": "镇龙",
+        "lineCn": "十四号线(知识城)",
+        "startTime": "06:24",
+        "stationName": "何棠下",
+        "endTime": "23:19"
+      }
+    ],
+    "保盈大道": [
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:03",
+        "stationName": "保盈大道",
+        "endTime": "22:43"
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:15",
+        "stationName": "保盈大道",
+        "endTime": "00:04"
+      }
+    ],
+    "傍江": [
+      {
+        "toStationName": "天河客运站",
+        "lineCn": "三号线",
+        "startTime": "06:23",
+        "stationName": "傍江",
+        "endTime": "22:52"
+      },
+      {
+        "toStationName": "海傍",
+        "lineCn": "三号线",
+        "startTime": "06:19",
+        "stationName": "傍江",
+        "endTime": "00:16"
+      }
+    ],
+    "公园前": [
+      {
+        "toStationName": "西塱",
+        "lineCn": "一号线",
+        "startTime": "06:15",
+        "stationName": "公园前",
+        "endTime": "23:44"
+      },
+      {
+        "toStationName": "广州东站",
+        "lineCn": "一号线",
+        "startTime": "06:10",
+        "stationName": "公园前",
+        "endTime": "23:10"
+      },
+      {
+        "toStationName": "广州南站",
+        "lineCn": "二号线",
+        "startTime": "06:16",
+        "stationName": "公园前",
+        "endTime": "23:57"
+      },
+      {
+        "toStationName": "嘉禾望岗",
+        "lineCn": "二号线",
+        "startTime": "06:12",
+        "stationName": "公园前",
+        "endTime": "23:57"
+      }
+    ],
+    "农讲所": [
+      {
+        "toStationName": "西塱",
+        "lineCn": "一号线",
+        "startTime": "06:22",
+        "stationName": "农讲所",
+        "endTime": "23:42"
+      },
+      {
+        "toStationName": "广州东站",
+        "lineCn": "一号线",
+        "startTime": "06:12",
+        "stationName": "农讲所",
+        "endTime": "23:12"
+      }
+    ],
+    "冼村": [
+      {
+        "toStationName": "万顷沙",
+        "lineCn": "十八号线",
+        "startTime": "06:15",
+        "stationName": "冼村",
+        "endTime": "23:15"
+      }
+    ],
+    "凤凰新村": [
+      {
+        "toStationName": "万胜围",
+        "lineCn": "八号线",
+        "startTime": "06:13",
+        "stationName": "凤凰新村",
+        "endTime": "23:31"
+      },
+      {
+        "toStationName": "滘心",
+        "lineCn": "八号线",
+        "startTime": "06:19",
+        "stationName": "凤凰新村",
+        "endTime": "23:24"
+      }
+    ],
+    "凤岗": [
+      {
+        "toStationName": "增城广场",
+        "lineCn": "二十一号线",
+        "startTime": "06:10",
+        "stationName": "凤岗",
+        "endTime": "23:55"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "二十一号线",
+        "startTime": "06:14",
+        "stationName": "凤岗",
+        "endTime": "22:49"
+      }
+    ],
+    "加庄": [
+      {
+        "toStationName": "美的大道",
+        "lineCn": "七号线",
+        "startTime": "06:10",
+        "stationName": "加庄",
+        "endTime": "22:55"
+      },
+      {
+        "toStationName": "燕山",
+        "lineCn": "七号线",
+        "startTime": "06:12",
+        "stationName": "加庄",
+        "endTime": "23:54"
+      }
+    ],
+    "动物园": [
+      {
+        "toStationName": "文冲",
+        "lineCn": "五号线",
+        "startTime": "06:14",
+        "stationName": "动物园",
+        "endTime": "23:50",
+        "mergeSTId": 363
+      },
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:17",
+        "stationName": "动物园",
+        "endTime": "23:27"
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:14",
+        "stationName": "动物园",
+        "endTime": "23:20"
+      }
+    ],
+    "北京路": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:05",
+        "stationName": "北京路",
+        "endTime": "23:37"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:15",
+        "stationName": "北京路",
+        "endTime": "23:10"
+      }
+    ],
+    "北山": [
+      {
+        "toStationName": "大学城南",
+        "lineCn": "十二号线（二沙岛-大学城南）",
+        "startTime": "06:13",
+        "stationName": "北山",
+        "endTime": "23:51"
+      },
+      {
+        "toStationName": "二沙岛",
+        "lineCn": "十二号线（二沙岛-大学城南）",
+        "startTime": "06:08",
+        "stationName": "北山",
+        "endTime": "23:08"
+      }
+    ],
+    "北滘公园": [
+      {
+        "toStationName": "美的大道",
+        "lineCn": "七号线",
+        "startTime": "06:28",
+        "stationName": "北滘公园",
+        "endTime": "00:02"
+      },
+      {
+        "toStationName": "姬堂",
+        "lineCn": "七号线",
+        "startTime": "06:03",
+        "stationName": "北滘公园",
+        "endTime": "23:12",
+        "mergeSTId": 370
+      },
+      {
+        "toStationName": "燕山",
+        "lineCn": "七号线",
+        "startTime": "06:03",
+        "stationName": "北滘公园",
+        "endTime": "22:47"
+      },
+      {
+        "toStationName": "顺德学院站",
+        "lineCn": "佛山地铁3号线",
+        "startTime": "06:03",
+        "stationName": "北滘公园",
+        "endTime": "23:56"
+      },
+      {
+        "toStationName": "佛山大学",
+        "lineCn": "佛山地铁3号线",
+        "startTime": "06:09",
+        "stationName": "北滘公园",
+        "endTime": "23:12"
+      }
+    ],
+    "区庄": [
+      {
+        "toStationName": "文冲",
+        "lineCn": "五号线",
+        "startTime": "06:12",
+        "stationName": "区庄",
+        "endTime": "23:48",
+        "mergeSTId": 363
+      },
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:10",
+        "stationName": "区庄",
+        "endTime": "23:29"
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:12",
+        "stationName": "区庄",
+        "endTime": "23:18"
+      },
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:15",
+        "stationName": "区庄",
+        "endTime": "23:29"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:11",
+        "stationName": "区庄",
+        "endTime": "23:18"
+      }
+    ],
+    "千灯湖": [
+      {
+        "toStationName": "沥滘",
+        "lineCn": "广佛线",
+        "startTime": "06:18",
+        "stationName": "千灯湖",
+        "endTime": "22:59"
+      },
+      {
+        "toStationName": "新城东",
+        "lineCn": "广佛线",
+        "startTime": "06:21",
+        "stationName": "千灯湖",
+        "endTime": "23:26"
+      }
+    ],
+    "华师": [
+      {
+        "toStationName": "天河客运站",
+        "lineCn": "三号线",
+        "startTime": "06:24",
+        "stationName": "华师",
+        "endTime": "23:33"
+      },
+      {
+        "toStationName": "海傍",
+        "lineCn": "三号线",
+        "startTime": "06:15",
+        "stationName": "华师",
+        "endTime": "23:35"
+      },
+      {
+        "toStationName": "龙口西(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:12",
+        "stationName": "华师",
+        "endTime": "21:57"
+      },
+      {
+        "toStationName": "华景路(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:01",
+        "stationName": "华师",
+        "endTime": "22:42"
+      },
+      {
+        "toStationName": "龙口西(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:12",
+        "stationName": "华师",
+        "endTime": "23:12",
+        "mergeSTId": 444
+      },
+      {
+        "toStationName": "华景路(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:01",
+        "stationName": "华师",
+        "endTime": "23:58",
+        "mergeSTId": 443
+      }
+    ],
+    "华景路": [
+      {
+        "toStationName": "华师(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:09",
+        "stationName": "华景路",
+        "endTime": "23:09",
+        "mergeSTId": 57
+      },
+      {
+        "toStationName": "天河公园(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:03",
+        "stationName": "华景路",
+        "endTime": "00:00",
+        "mergeSTId": 248
+      },
+      {
+        "toStationName": "华师(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:09",
+        "stationName": "华景路",
+        "endTime": "21:54"
+      },
+      {
+        "toStationName": "天河公园(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:03",
+        "stationName": "华景路",
+        "endTime": "22:45"
+      }
+    ],
+    "华林寺": [
+      {
+        "toStationName": "万胜围",
+        "lineCn": "八号线",
+        "startTime": "06:25",
+        "stationName": "华林寺",
+        "endTime": "23:25"
+      },
+      {
+        "toStationName": "滘心",
+        "lineCn": "八号线",
+        "startTime": "06:04",
+        "stationName": "华林寺",
+        "endTime": "23:30"
+      }
+    ],
+    "南岗": [
+      {
+        "toStationName": "新沙",
+        "lineCn": "十三号线",
+        "startTime": "06:05",
+        "stationName": "南岗",
+        "endTime": "23:40"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "十三号线",
+        "startTime": "06:15",
+        "stationName": "南岗",
+        "endTime": "22:45"
+      }
+    ],
+    "南庄": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:00",
+        "stationName": "南庄",
+        "endTime": "23:00"
+      }
+    ],
+    "南村万博": [
+      {
+        "toStationName": "美的大道",
+        "lineCn": "七号线",
+        "startTime": "06:12",
+        "stationName": "南村万博",
+        "endTime": "23:29"
+      },
+      {
+        "toStationName": "姬堂",
+        "lineCn": "七号线",
+        "startTime": "06:03",
+        "stationName": "南村万博",
+        "endTime": "23:45",
+        "mergeSTId": 370
+      },
+      {
+        "toStationName": "燕山",
+        "lineCn": "七号线",
+        "startTime": "06:03",
+        "stationName": "南村万博",
+        "endTime": "23:20"
+      },
+      {
+        "toStationName": "冼村",
+        "lineCn": "十八号线",
+        "startTime": "06:05",
+        "stationName": "南村万博",
+        "endTime": "22:54"
+      },
+      {
+        "toStationName": "万顷沙",
+        "lineCn": "十八号线",
+        "startTime": "06:22",
+        "stationName": "南村万博",
+        "endTime": "23:32"
+      }
+    ],
+    "南桂路": [
+      {
+        "toStationName": "沥滘",
+        "lineCn": "广佛线",
+        "startTime": "06:14",
+        "stationName": "南桂路",
+        "endTime": "22:54"
+      },
+      {
+        "toStationName": "新城东",
+        "lineCn": "广佛线",
+        "startTime": "06:03",
+        "stationName": "南桂路",
+        "endTime": "23:31"
+      }
+    ],
+    "南横": [
+      {
+        "toStationName": "黄村",
+        "lineCn": "四号线",
+        "startTime": "06:02",
+        "stationName": "南横",
+        "endTime": "22:32"
+      },
+      {
+        "toStationName": "南沙客运港",
+        "lineCn": "四号线",
+        "startTime": "06:19",
+        "stationName": "南横",
+        "endTime": "00:23"
+      }
+    ],
+    "南沙客运港": [
+      {
+        "toStationName": "黄村",
+        "lineCn": "四号线",
+        "startTime": "06:00",
+        "stationName": "南沙客运港",
+        "endTime": "22:30"
+      },
+      {
+        "toStationName": "南沙客运港",
+        "lineCn": "四号线",
+        "startTime": "——",
+        "stationName": "南沙客运港",
+        "endTime": "——"
+      }
+    ],
+    "南洲": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "二号线",
+        "startTime": "06:15",
+        "stationName": "南洲",
+        "endTime": "00:12"
+      },
+      {
+        "toStationName": "嘉禾望岗",
+        "lineCn": "二号线",
+        "startTime": "06:13",
+        "stationName": "南洲",
+        "endTime": "23:42"
+      },
+      {
+        "toStationName": "沥滘",
+        "lineCn": "广佛线",
+        "startTime": "06:25",
+        "stationName": "南洲",
+        "endTime": "23:27"
+      },
+      {
+        "toStationName": "新城东",
+        "lineCn": "广佛线",
+        "startTime": "06:02",
+        "stationName": "南洲",
+        "endTime": "23:02"
+      }
+    ],
+    "南浦": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "二号线",
+        "startTime": "06:20",
+        "stationName": "南浦",
+        "endTime": "00:17"
+      },
+      {
+        "toStationName": "嘉禾望岗",
+        "lineCn": "二号线",
+        "startTime": "06:08",
+        "stationName": "南浦",
+        "endTime": "23:36"
+      }
+    ],
+    "南浦西": [
+      {
+        "toStationName": "芳村",
+        "lineCn": "二十二号线",
+        "startTime": "06:07",
+        "stationName": "南浦西",
+        "endTime": "23:13"
+      },
+      {
+        "toStationName": "番禺广场",
+        "lineCn": "二十二号线",
+        "startTime": "06:08",
+        "stationName": "南浦西",
+        "endTime": "23:10"
+      }
+    ],
+    "南海神庙": [
+      {
+        "toStationName": "新沙",
+        "lineCn": "十三号线",
+        "startTime": "06:00",
+        "stationName": "南海神庙",
+        "endTime": "23:34"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "十三号线",
+        "startTime": "06:00",
+        "stationName": "南海神庙",
+        "endTime": "22:51"
+      }
+    ],
+    "南涌": [
+      {
+        "toStationName": "美的大道",
+        "lineCn": "七号线",
+        "startTime": "06:22",
+        "stationName": "南涌",
+        "endTime": "23:56"
+      },
+      {
+        "toStationName": "姬堂",
+        "lineCn": "七号线",
+        "startTime": "06:08",
+        "stationName": "南涌",
+        "endTime": "23:18",
+        "mergeSTId": 370
+      },
+      {
+        "toStationName": "燕山",
+        "lineCn": "七号线",
+        "startTime": "06:08",
+        "stationName": "南涌",
+        "endTime": "22:53"
+      }
+    ],
+    "南漖": [
+      {
+        "toStationName": "芳村",
+        "lineCn": "二十二号线",
+        "startTime": "06:10",
+        "stationName": "南漖",
+        "endTime": "23:16"
+      },
+      {
+        "toStationName": "番禺广场",
+        "lineCn": "二十二号线",
+        "startTime": "06:06",
+        "stationName": "南漖",
+        "endTime": "23:07"
+      }
+    ],
+    "厦滘": [
+      {
+        "toStationName": "天河客运站",
+        "lineCn": "三号线",
+        "startTime": "06:00",
+        "stationName": "厦滘",
+        "endTime": "23:10"
+      },
+      {
+        "toStationName": "海傍",
+        "lineCn": "三号线",
+        "startTime": "06:27",
+        "stationName": "厦滘",
+        "endTime": "23:58"
+      }
+    ],
+    "双岗": [
+      {
+        "toStationName": "新沙",
+        "lineCn": "十三号线",
+        "startTime": "06:16",
+        "stationName": "双岗",
+        "endTime": "23:31"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "十三号线",
+        "startTime": "06:02",
+        "stationName": "双岗",
+        "endTime": "22:55"
+      }
+    ],
+    "双沙": [
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:11",
+        "stationName": "双沙",
+        "endTime": "22:51"
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:08",
+        "stationName": "双沙",
+        "endTime": "23:56"
+      }
+    ],
+    "同和": [
+      {
+        "toStationName": "体育西路",
+        "lineCn": "三北线",
+        "startTime": "06:08",
+        "stationName": "同和",
+        "endTime": "23:40"
+      },
+      {
+        "toStationName": "机场北（T2）",
+        "lineCn": "三北线",
+        "startTime": "06:14",
+        "stationName": "同和",
+        "endTime": "23:43"
+      }
+    ],
+    "同德": [
+      {
+        "toStationName": "万胜围",
+        "lineCn": "八号线",
+        "startTime": "06:15",
+        "stationName": "同德",
+        "endTime": "23:15"
+      },
+      {
+        "toStationName": "滘心",
+        "lineCn": "八号线",
+        "startTime": "06:14",
+        "stationName": "同德",
+        "endTime": "23:41"
+      }
+    ],
+    "同济路": [
+      {
+        "toStationName": "沥滘",
+        "lineCn": "广佛线",
+        "startTime": "06:03",
+        "stationName": "同济路",
+        "endTime": "22:43"
+      },
+      {
+        "toStationName": "新城东",
+        "lineCn": "广佛线",
+        "startTime": "06:14",
+        "stationName": "同济路",
+        "endTime": "23:42"
+      }
+    ],
+    "同福西": [
+      {
+        "toStationName": "万胜围",
+        "lineCn": "八号线",
+        "startTime": "06:11",
+        "stationName": "同福西",
+        "endTime": "23:29"
+      },
+      {
+        "toStationName": "滘心",
+        "lineCn": "八号线",
+        "startTime": "06:21",
+        "stationName": "同福西",
+        "endTime": "23:26"
+      }
+    ],
+    "员岗": [
+      {
+        "toStationName": "美的大道",
+        "lineCn": "七号线",
+        "startTime": "06:08",
+        "stationName": "员岗",
+        "endTime": "23:25"
+      },
+      {
+        "toStationName": "姬堂",
+        "lineCn": "七号线",
+        "startTime": "06:06",
+        "stationName": "员岗",
+        "endTime": "23:49",
+        "mergeSTId": 370
+      },
+      {
+        "toStationName": "燕山",
+        "lineCn": "七号线",
+        "startTime": "06:06",
+        "stationName": "员岗",
+        "endTime": "23:24"
+      }
+    ],
+    "员村": [
+      {
+        "toStationName": "文冲",
+        "lineCn": "五号线",
+        "startTime": "06:12",
+        "stationName": "员村",
+        "endTime": "00:04",
+        "mergeSTId": 363
+      },
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:11",
+        "stationName": "员村",
+        "endTime": "23:14"
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:12",
+        "stationName": "员村",
+        "endTime": "23:34"
+      },
+      {
+        "toStationName": "天河公园(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:04",
+        "stationName": "员村",
+        "endTime": "21:49"
+      },
+      {
+        "toStationName": "琶洲(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:08",
+        "stationName": "员村",
+        "endTime": "22:50"
+      },
+      {
+        "toStationName": "天河公园(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:04",
+        "stationName": "员村",
+        "endTime": "23:04",
+        "mergeSTId": 248
+      },
+      {
+        "toStationName": "琶洲(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:08",
+        "stationName": "员村",
+        "endTime": "00:05",
+        "mergeSTId": 121
+      }
+    ],
+    "嘉禾望岗": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "二号线",
+        "startTime": "06:00",
+        "stationName": "嘉禾望岗",
+        "endTime": "23:35"
+      },
+      {
+        "toStationName": "体育西路",
+        "lineCn": "三北线",
+        "startTime": "06:00",
+        "stationName": "嘉禾望岗",
+        "endTime": "23:32"
+      },
+      {
+        "toStationName": "机场北（T2）",
+        "lineCn": "三北线",
+        "startTime": "06:00",
+        "stationName": "嘉禾望岗",
+        "endTime": "23:52"
+      },
+      {
+        "toStationName": "东风",
+        "lineCn": "十四号线",
+        "startTime": "06:00",
+        "stationName": "嘉禾望岗",
+        "endTime": "23:04"
+      },
+      {
+        "toStationName": "乐嘉路",
+        "lineCn": "十四号线",
+        "startTime": "06:00",
+        "stationName": "嘉禾望岗",
+        "endTime": "23:26"
+      }
+    ],
+    "团一大广场": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:03",
+        "stationName": "团一大广场",
+        "endTime": "23:36"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:17",
+        "stationName": "团一大广场",
+        "endTime": "23:12"
+      }
+    ],
+    "坑口": [
+      {
+        "toStationName": "西塱",
+        "lineCn": "一号线",
+        "startTime": "06:29",
+        "stationName": "坑口",
+        "endTime": "00:00"
+      },
+      {
+        "toStationName": "广州东站",
+        "lineCn": "一号线",
+        "startTime": "06:02",
+        "stationName": "坑口",
+        "endTime": "22:57"
+      }
+    ],
+    "坑贝": [
+      {
+        "toStationName": "增城广场",
+        "lineCn": "二十一号线",
+        "startTime": "06:08",
+        "stationName": "坑贝",
+        "endTime": "23:52"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "二十一号线",
+        "startTime": "06:04",
+        "stationName": "坑贝",
+        "endTime": "22:52"
+      }
+    ],
+    "坦尾": [
+      {
+        "toStationName": "文冲",
+        "lineCn": "五号线",
+        "startTime": "06:17",
+        "stationName": "坦尾",
+        "endTime": "23:32",
+        "mergeSTId": 363
+      },
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:19",
+        "stationName": "坦尾",
+        "endTime": "23:46"
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:17",
+        "stationName": "坦尾",
+        "endTime": "23:02"
+      },
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:17",
+        "stationName": "坦尾",
+        "endTime": "23:50"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:08",
+        "stationName": "坦尾",
+        "endTime": "22:58"
+      }
+    ],
+    "塘坑": [
+      {
+        "toStationName": "黄村",
+        "lineCn": "四号线",
+        "startTime": "06:06",
+        "stationName": "塘坑",
+        "endTime": "22:35"
+      },
+      {
+        "toStationName": "南沙客运港",
+        "lineCn": "四号线",
+        "startTime": "06:16",
+        "stationName": "塘坑",
+        "endTime": "00:20"
+      }
+    ],
+    "增城广场": [
+      {
+        "toStationName": "天河公园",
+        "lineCn": "二十一号线",
+        "startTime": "06:00",
+        "stationName": "增城广场",
+        "endTime": "22:35"
+      }
+    ],
+    "夏园": [
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:06",
+        "stationName": "夏园",
+        "endTime": "22:46"
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:13",
+        "stationName": "夏园",
+        "endTime": "00:02"
+      },
+      {
+        "toStationName": "新沙",
+        "lineCn": "十三号线",
+        "startTime": "06:02",
+        "stationName": "夏园",
+        "endTime": "23:37"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "十三号线",
+        "startTime": "06:18",
+        "stationName": "夏园",
+        "endTime": "22:49"
+      }
+    ],
+    "夏港": [
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:01",
+        "stationName": "夏港",
+        "endTime": "22:41"
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:17",
+        "stationName": "夏港",
+        "endTime": "00:07"
+      }
+    ],
+    "夏良": [
+      {
+        "toStationName": "东风",
+        "lineCn": "十四号线",
+        "startTime": "06:07",
+        "stationName": "夏良",
+        "endTime": "23:13"
+      },
+      {
+        "toStationName": "乐嘉路",
+        "lineCn": "十四号线",
+        "startTime": "06:13",
+        "stationName": "夏良",
+        "endTime": "23:18"
+      }
+    ],
+    "大冲口": [
+      {
+        "toStationName": "沙涌(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:03",
+        "stationName": "大冲口",
+        "endTime": "23:49",
+        "mergeSTId": 158
+      },
+      {
+        "toStationName": "芳村(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:06",
+        "stationName": "大冲口",
+        "endTime": "23:21",
+        "mergeSTId": 5
+      },
+      {
+        "toStationName": "沙涌(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:03",
+        "stationName": "大冲口",
+        "endTime": "22:34"
+      },
+      {
+        "toStationName": "芳村(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:06",
+        "stationName": "大冲口",
+        "endTime": "22:06"
+      }
+    ],
+    "大剧院": [
+      {
+        "toStationName": "广州塔",
+        "lineCn": "APM",
+        "startTime": "07:08",
+        "stationName": "大剧院",
+        "endTime": "23:37"
+      },
+      {
+        "toStationName": "林和西",
+        "lineCn": "APM",
+        "startTime": "07:03",
+        "stationName": "大剧院",
+        "endTime": "23:32"
+      }
+    ],
+    "大塘": [
+      {
+        "toStationName": "天河客运站",
+        "lineCn": "三号线",
+        "startTime": "06:06",
+        "stationName": "大塘",
+        "endTime": "23:15"
+      },
+      {
+        "toStationName": "海傍",
+        "lineCn": "三号线",
+        "startTime": "06:21",
+        "stationName": "大塘",
+        "endTime": "23:52"
+      },
+      {
+        "toStationName": "龙潭(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:07",
+        "stationName": "大塘",
+        "endTime": "22:53"
+      },
+      {
+        "toStationName": "上涌(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:01",
+        "stationName": "大塘",
+        "endTime": "21:46"
+      },
+      {
+        "toStationName": "龙潭(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:07",
+        "stationName": "大塘",
+        "endTime": "00:08",
+        "mergeSTId": 271
+      },
+      {
+        "toStationName": "上涌(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:01",
+        "stationName": "大塘",
+        "endTime": "23:01",
+        "mergeSTId": 456
+      }
+    ],
+    "大学城北": [
+      {
+        "toStationName": "黄村",
+        "lineCn": "四号线",
+        "startTime": "06:06",
+        "stationName": "大学城北",
+        "endTime": "23:27"
+      },
+      {
+        "toStationName": "南沙客运港",
+        "lineCn": "四号线",
+        "startTime": "06:14",
+        "stationName": "大学城北",
+        "endTime": "23:28"
+      },
+      {
+        "toStationName": "大学城南",
+        "lineCn": "十二号线（二沙岛-大学城南）",
+        "startTime": "06:18",
+        "stationName": "大学城北",
+        "endTime": "23:56"
+      },
+      {
+        "toStationName": "二沙岛",
+        "lineCn": "十二号线（二沙岛-大学城南）",
+        "startTime": "06:02",
+        "stationName": "大学城北",
+        "endTime": "23:02"
+      }
+    ],
+    "大学城南": [
+      {
+        "toStationName": "黄村",
+        "lineCn": "四号线",
+        "startTime": "06:03",
+        "stationName": "大学城南",
+        "endTime": "23:24"
+      },
+      {
+        "toStationName": "南沙客运港",
+        "lineCn": "四号线",
+        "startTime": "06:18",
+        "stationName": "大学城南",
+        "endTime": "23:32"
+      },
+      {
+        "toStationName": "美的大道",
+        "lineCn": "七号线",
+        "startTime": "06:00",
+        "stationName": "大学城南",
+        "endTime": "23:16"
+      },
+      {
+        "toStationName": "姬堂",
+        "lineCn": "七号线",
+        "startTime": "06:16",
+        "stationName": "大学城南",
+        "endTime": "23:58",
+        "mergeSTId": 370
+      },
+      {
+        "toStationName": "燕山",
+        "lineCn": "七号线",
+        "startTime": "06:16",
+        "stationName": "大学城南",
+        "endTime": "23:33"
+      },
+      {
+        "toStationName": "二沙岛",
+        "lineCn": "十二号线（二沙岛-大学城南）",
+        "startTime": "06:00",
+        "stationName": "大学城南",
+        "endTime": "23:00"
+      }
+    ],
+    "大干围": [
+      {
+        "toStationName": "西塱",
+        "lineCn": "十号线",
+        "startTime": "06:21",
+        "stationName": "大干围",
+        "endTime": "23:53"
+      },
+      {
+        "toStationName": "杨箕东",
+        "lineCn": "十号线",
+        "startTime": "06:08",
+        "stationName": "大干围",
+        "endTime": "23:07"
+      }
+    ],
+    "大沙东": [
+      {
+        "toStationName": "文冲",
+        "lineCn": "五号线",
+        "startTime": "06:13",
+        "stationName": "大沙东",
+        "endTime": "00:20",
+        "mergeSTId": 363
+      },
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:01",
+        "stationName": "大沙东",
+        "endTime": "22:56"
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:13",
+        "stationName": "大沙东",
+        "endTime": "23:51"
+      },
+      {
+        "toStationName": "美的大道",
+        "lineCn": "七号线",
+        "startTime": "06:17",
+        "stationName": "大沙东",
+        "endTime": "23:01"
+      },
+      {
+        "toStationName": "姬堂",
+        "lineCn": "七号线",
+        "startTime": "06:30",
+        "stationName": "大沙东",
+        "endTime": "00:13",
+        "mergeSTId": 370
+      },
+      {
+        "toStationName": "燕山",
+        "lineCn": "七号线",
+        "startTime": "06:30",
+        "stationName": "大沙东",
+        "endTime": "23:48"
+      }
+    ],
+    "大沙地": [
+      {
+        "toStationName": "文冲",
+        "lineCn": "五号线",
+        "startTime": "06:11",
+        "stationName": "大沙地",
+        "endTime": "00:18",
+        "mergeSTId": 363
+      },
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:03",
+        "stationName": "大沙地",
+        "endTime": "22:58"
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:11",
+        "stationName": "大沙地",
+        "endTime": "23:49"
+      }
+    ],
+    "大洲": [
+      {
+        "toStationName": "美的大道",
+        "lineCn": "七号线",
+        "startTime": "06:12",
+        "stationName": "大洲",
+        "endTime": "23:46"
+      },
+      {
+        "toStationName": "姬堂",
+        "lineCn": "七号线",
+        "startTime": "06:19",
+        "stationName": "大洲",
+        "endTime": "23:28",
+        "mergeSTId": 370
+      },
+      {
+        "toStationName": "燕山",
+        "lineCn": "七号线",
+        "startTime": "06:19",
+        "stationName": "大洲",
+        "endTime": "23:03"
+      }
+    ],
+    "大涌": [
+      {
+        "toStationName": "黄村",
+        "lineCn": "四号线",
+        "startTime": "06:08",
+        "stationName": "大涌",
+        "endTime": "22:38"
+      },
+      {
+        "toStationName": "南沙客运港",
+        "lineCn": "四号线",
+        "startTime": "06:14",
+        "stationName": "大涌",
+        "endTime": "00:17"
+      }
+    ],
+    "大石": [
+      {
+        "toStationName": "天河客运站",
+        "lineCn": "三号线",
+        "startTime": "06:12",
+        "stationName": "大石",
+        "endTime": "23:07"
+      },
+      {
+        "toStationName": "海傍",
+        "lineCn": "三号线",
+        "startTime": "06:03",
+        "stationName": "大石",
+        "endTime": "00:00"
+      }
+    ],
+    "大观南路": [
+      {
+        "toStationName": "增城广场",
+        "lineCn": "二十一号线",
+        "startTime": "06:10",
+        "stationName": "大观南路",
+        "endTime": "23:13"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "二十一号线",
+        "startTime": "06:13",
+        "stationName": "大观南路",
+        "endTime": "23:31"
+      }
+    ],
+    "大金钟路": [
+      {
+        "toStationName": "中医药大学(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:02",
+        "stationName": "大金钟路",
+        "endTime": "23:25",
+        "mergeSTId": 447
+      },
+      {
+        "toStationName": "云台花园(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:07",
+        "stationName": "大金钟路",
+        "endTime": "23:44",
+        "mergeSTId": 445
+      },
+      {
+        "toStationName": "中医药大学(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:02",
+        "stationName": "大金钟路",
+        "endTime": "22:10"
+      },
+      {
+        "toStationName": "云台花园(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:07",
+        "stationName": "大金钟路",
+        "endTime": "22:29"
+      }
+    ],
+    "天平架": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:16",
+        "stationName": "天平架",
+        "endTime": "23:21"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:18",
+        "stationName": "天平架",
+        "endTime": "23:26"
+      }
+    ],
+    "天河公园": [
+      {
+        "toStationName": "华景路(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:07",
+        "stationName": "天河公园",
+        "endTime": "21:52"
+      },
+      {
+        "toStationName": "员村(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:06",
+        "stationName": "天河公园",
+        "endTime": "22:48"
+      },
+      {
+        "toStationName": "华景路(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:07",
+        "stationName": "天河公园",
+        "endTime": "23:07",
+        "mergeSTId": 443
+      },
+      {
+        "toStationName": "员村(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:06",
+        "stationName": "天河公园",
+        "endTime": "00:03",
+        "mergeSTId": 99
+      },
+      {
+        "toStationName": "新沙",
+        "lineCn": "十三号线",
+        "startTime": "06:00",
+        "stationName": "天河公园",
+        "endTime": "23:13"
+      },
+      {
+        "toStationName": "增城广场",
+        "lineCn": "二十一号线",
+        "startTime": "06:02",
+        "stationName": "天河公园",
+        "endTime": "23:05"
+      }
+    ],
+    "天河南": [
+      {
+        "toStationName": "广州塔",
+        "lineCn": "APM",
+        "startTime": "07:03",
+        "stationName": "天河南",
+        "endTime": "23:32"
+      },
+      {
+        "toStationName": "林和西",
+        "lineCn": "APM",
+        "startTime": "07:08",
+        "stationName": "天河南",
+        "endTime": "23:37"
+      }
+    ],
+    "天河客运站": [
+      {
+        "toStationName": "海傍",
+        "lineCn": "三号线",
+        "startTime": "06:10",
+        "stationName": "天河客运站",
+        "endTime": "23:30"
+      },
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:11",
+        "stationName": "天河客运站",
+        "endTime": "23:16"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:23",
+        "stationName": "天河客运站",
+        "endTime": "23:30"
+      }
+    ],
+    "天河智慧城": [
+      {
+        "toStationName": "增城广场",
+        "lineCn": "二十一号线",
+        "startTime": "06:13",
+        "stationName": "天河智慧城",
+        "endTime": "23:16"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "二十一号线",
+        "startTime": "06:10",
+        "stationName": "天河智慧城",
+        "endTime": "23:28"
+      }
+    ],
+    "天河珠村": [
+      {
+        "toStationName": "新沙",
+        "lineCn": "十三号线",
+        "startTime": "06:07",
+        "stationName": "天河珠村",
+        "endTime": "23:22"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "十三号线",
+        "startTime": "06:11",
+        "stationName": "天河珠村",
+        "endTime": "23:04"
+      }
+    ],
+    "太和": [
+      {
+        "toStationName": "东风",
+        "lineCn": "十四号线",
+        "startTime": "06:10",
+        "stationName": "太和",
+        "endTime": "23:16"
+      },
+      {
+        "toStationName": "乐嘉路",
+        "lineCn": "十四号线",
+        "startTime": "06:10",
+        "stationName": "太和",
+        "endTime": "23:15"
+      }
+    ],
+    "太平": [
+      {
+        "toStationName": "东风",
+        "lineCn": "十四号线",
+        "startTime": "06:09",
+        "stationName": "太平",
+        "endTime": "23:39"
+      },
+      {
+        "toStationName": "乐嘉路",
+        "lineCn": "十四号线",
+        "startTime": "06:07",
+        "stationName": "太平",
+        "endTime": "22:52"
+      }
+    ],
+    "如意坊": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:14",
+        "stationName": "如意坊",
+        "endTime": "23:47"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:10",
+        "stationName": "如意坊",
+        "endTime": "23:00"
+      },
+      {
+        "toStationName": "石围塘(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:18",
+        "stationName": "如意坊",
+        "endTime": "22:26"
+      },
+      {
+        "toStationName": "中山八(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:13",
+        "stationName": "如意坊",
+        "endTime": "22:13"
+      },
+      {
+        "toStationName": "石围塘(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:18",
+        "stationName": "如意坊",
+        "endTime": "23:41",
+        "mergeSTId": 450
+      },
+      {
+        "toStationName": "中山八(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:13",
+        "stationName": "如意坊",
+        "endTime": "23:28",
+        "mergeSTId": 109
+      }
+    ],
+    "妇儿中心": [
+      {
+        "toStationName": "广州塔",
+        "lineCn": "APM",
+        "startTime": "07:06",
+        "stationName": "妇儿中心",
+        "endTime": "23:34"
+      },
+      {
+        "toStationName": "林和西",
+        "lineCn": "APM",
+        "startTime": "07:05",
+        "stationName": "妇儿中心",
+        "endTime": "23:34"
+      }
+    ],
+    "姬堂": [
+      {
+        "toStationName": "美的大道",
+        "lineCn": "七号线",
+        "startTime": "06:13",
+        "stationName": "姬堂",
+        "endTime": "22:57"
+      },
+      {
+        "toStationName": "燕山",
+        "lineCn": "七号线",
+        "startTime": "06:10",
+        "stationName": "姬堂",
+        "endTime": "23:52"
+      }
+    ],
+    "季华园": [
+      {
+        "toStationName": "沥滘",
+        "lineCn": "广佛线",
+        "startTime": "06:01",
+        "stationName": "季华园",
+        "endTime": "22:41"
+      },
+      {
+        "toStationName": "新城东",
+        "lineCn": "广佛线",
+        "startTime": "06:16",
+        "stationName": "季华园",
+        "endTime": "23:45"
+      }
+    ],
+    "官洲": [
+      {
+        "toStationName": "黄村",
+        "lineCn": "四号线",
+        "startTime": "06:09",
+        "stationName": "官洲",
+        "endTime": "23:29"
+      },
+      {
+        "toStationName": "南沙客运港",
+        "lineCn": "四号线",
+        "startTime": "06:12",
+        "stationName": "官洲",
+        "endTime": "23:26"
+      },
+      {
+        "toStationName": "大学城南",
+        "lineCn": "十二号线（二沙岛-大学城南）",
+        "startTime": "06:16",
+        "stationName": "官洲",
+        "endTime": "23:54"
+      },
+      {
+        "toStationName": "二沙岛",
+        "lineCn": "十二号线（二沙岛-大学城南）",
+        "startTime": "06:05",
+        "stationName": "官洲",
+        "endTime": "23:05"
+      }
+    ],
+    "官湖": [
+      {
+        "toStationName": "新沙",
+        "lineCn": "十三号线",
+        "startTime": "06:18",
+        "stationName": "官湖",
+        "endTime": "23:54"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "十三号线",
+        "startTime": "06:01",
+        "stationName": "官湖",
+        "endTime": "22:31"
+      }
+    ],
+    "宝岗大道": [
+      {
+        "toStationName": "万胜围",
+        "lineCn": "八号线",
+        "startTime": "06:16",
+        "stationName": "宝岗大道",
+        "endTime": "23:35"
+      },
+      {
+        "toStationName": "滘心",
+        "lineCn": "八号线",
+        "startTime": "06:15",
+        "stationName": "宝岗大道",
+        "endTime": "23:20"
+      }
+    ],
+    "客村": [
+      {
+        "toStationName": "天河客运站",
+        "lineCn": "三号线",
+        "startTime": "06:09",
+        "stationName": "客村",
+        "endTime": "23:18"
+      },
+      {
+        "toStationName": "海傍",
+        "lineCn": "三号线",
+        "startTime": "06:19",
+        "stationName": "客村",
+        "endTime": "23:49"
+      },
+      {
+        "toStationName": "万胜围",
+        "lineCn": "八号线",
+        "startTime": "06:14",
+        "stationName": "客村",
+        "endTime": "23:45"
+      },
+      {
+        "toStationName": "滘心",
+        "lineCn": "八号线",
+        "startTime": "06:04",
+        "stationName": "客村",
+        "endTime": "23:09"
+      }
+    ],
+    "小北": [
+      {
+        "toStationName": "文冲",
+        "lineCn": "五号线",
+        "startTime": "06:17",
+        "stationName": "小北",
+        "endTime": "23:44",
+        "mergeSTId": 363
+      },
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:13",
+        "stationName": "小北",
+        "endTime": "23:34"
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:17",
+        "stationName": "小北",
+        "endTime": "23:14"
+      }
+    ],
+    "小坪": [
+      {
+        "toStationName": "万胜围",
+        "lineCn": "八号线",
+        "startTime": "06:07",
+        "stationName": "小坪",
+        "endTime": "23:07"
+      },
+      {
+        "toStationName": "滘心",
+        "lineCn": "八号线",
+        "startTime": "06:22",
+        "stationName": "小坪",
+        "endTime": "23:48"
+      }
+    ],
+    "山田": [
+      {
+        "toStationName": "增城广场",
+        "lineCn": "二十一号线",
+        "startTime": "06:18",
+        "stationName": "山田",
+        "endTime": "00:03"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "二十一号线",
+        "startTime": "06:07",
+        "stationName": "山田",
+        "endTime": "22:42"
+      }
+    ],
+    "岗顶": [
+      {
+        "toStationName": "天河客运站",
+        "lineCn": "三号线",
+        "startTime": "06:22",
+        "stationName": "岗顶",
+        "endTime": "23:31"
+      },
+      {
+        "toStationName": "海傍",
+        "lineCn": "三号线",
+        "startTime": "06:17",
+        "stationName": "岗顶",
+        "endTime": "23:37"
+      }
+    ],
+    "工业大道南": [
+      {
+        "toStationName": "西塱",
+        "lineCn": "十号线",
+        "startTime": "06:19",
+        "stationName": "工业大道南",
+        "endTime": "23:51"
+      },
+      {
+        "toStationName": "杨箕东",
+        "lineCn": "十号线",
+        "startTime": "06:10",
+        "stationName": "工业大道南",
+        "endTime": "23:09"
+      }
+    ],
+    "市二宫": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "二号线",
+        "startTime": "06:21",
+        "stationName": "市二宫",
+        "endTime": "00:02"
+      },
+      {
+        "toStationName": "嘉禾望岗",
+        "lineCn": "二号线",
+        "startTime": "06:16",
+        "stationName": "市二宫",
+        "endTime": "23:52"
+      }
+    ],
+    "市广路": [
+      {
+        "toStationName": "芳村",
+        "lineCn": "二十二号线",
+        "startTime": "06:04",
+        "stationName": "市广路",
+        "endTime": "22:59"
+      },
+      {
+        "toStationName": "番禺广场",
+        "lineCn": "二十二号线",
+        "startTime": "06:09",
+        "stationName": "市广路",
+        "endTime": "23:24"
+      }
+    ],
+    "市桥": [
+      {
+        "toStationName": "天河客运站",
+        "lineCn": "三号线",
+        "startTime": "06:03",
+        "stationName": "市桥",
+        "endTime": "22:59"
+      },
+      {
+        "toStationName": "海傍",
+        "lineCn": "三号线",
+        "startTime": "06:12",
+        "stationName": "市桥",
+        "endTime": "00:09"
+      }
+    ],
+    "广州东站": [
+      {
+        "toStationName": "西塱",
+        "lineCn": "一号线",
+        "startTime": "06:10",
+        "stationName": "广州东站",
+        "endTime": "23:30"
+      },
+      {
+        "toStationName": "体育西路",
+        "lineCn": "三北线",
+        "startTime": "06:00",
+        "stationName": "广州东站",
+        "endTime": "23:50"
+      },
+      {
+        "toStationName": "机场北（T2）",
+        "lineCn": "三北线",
+        "startTime": "06:04",
+        "stationName": "广州东站",
+        "endTime": "23:34"
+      },
+      {
+        "toStationName": "沙河(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:17",
+        "stationName": "广州东站",
+        "endTime": "22:02"
+      },
+      {
+        "toStationName": "龙口西(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:15",
+        "stationName": "广州东站",
+        "endTime": "22:38"
+      },
+      {
+        "toStationName": "沙河(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:17",
+        "stationName": "广州东站",
+        "endTime": "23:17",
+        "mergeSTId": 154
+      },
+      {
+        "toStationName": "龙口西(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:15",
+        "stationName": "广州东站",
+        "endTime": "23:53",
+        "mergeSTId": 444
+      }
+    ],
+    "广州体育馆": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "十二号线",
+        "startTime": "06:00",
+        "stationName": "广州体育馆",
+        "endTime": "23:39"
+      }
+    ],
+    "广州北站": [
+      {
+        "toStationName": "高增",
+        "lineCn": "九号线",
+        "startTime": "06:05",
+        "stationName": "广州北站",
+        "endTime": "22:35"
+      },
+      {
+        "toStationName": "飞鹅岭",
+        "lineCn": "九号线",
+        "startTime": "06:26",
+        "stationName": "广州北站",
+        "endTime": "23:35"
+      }
+    ],
+    "广州南站": [
+      {
+        "toStationName": "嘉禾望岗",
+        "lineCn": "二号线",
+        "startTime": "06:00",
+        "stationName": "广州南站",
+        "endTime": "23:30"
+      },
+      {
+        "toStationName": "美的大道",
+        "lineCn": "七号线",
+        "startTime": "06:10",
+        "stationName": "广州南站",
+        "endTime": "23:43"
+      },
+      {
+        "toStationName": "姬堂",
+        "lineCn": "七号线",
+        "startTime": "06:00",
+        "stationName": "广州南站",
+        "endTime": "23:30",
+        "mergeSTId": 370
+      },
+      {
+        "toStationName": "燕山",
+        "lineCn": "七号线",
+        "startTime": "06:00",
+        "stationName": "广州南站",
+        "endTime": "23:05"
+      },
+      {
+        "toStationName": "芳村",
+        "lineCn": "二十二号线",
+        "startTime": "06:11",
+        "stationName": "广州南站",
+        "endTime": "23:06"
+      },
+      {
+        "toStationName": "番禺广场",
+        "lineCn": "二十二号线",
+        "startTime": "06:02",
+        "stationName": "广州南站",
+        "endTime": "23:17"
+      },
+      {
+        "toStationName": "南庄",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:00",
+        "stationName": "广州南站",
+        "endTime": "23:30"
+      }
+    ],
+    "广州塔": [
+      {
+        "toStationName": "天河客运站",
+        "lineCn": "三号线",
+        "startTime": "06:11",
+        "stationName": "广州塔",
+        "endTime": "23:20"
+      },
+      {
+        "toStationName": "海傍",
+        "lineCn": "三号线",
+        "startTime": "06:16",
+        "stationName": "广州塔",
+        "endTime": "23:47"
+      },
+      {
+        "toStationName": "林和西",
+        "lineCn": "APM",
+        "startTime": "07:00",
+        "stationName": "广州塔",
+        "endTime": "23:30"
+      }
+    ],
+    "广州火车站": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "二号线",
+        "startTime": "06:11",
+        "stationName": "广州火车站",
+        "endTime": "23:51"
+      },
+      {
+        "toStationName": "嘉禾望岗",
+        "lineCn": "二号线",
+        "startTime": "06:18",
+        "stationName": "广州火车站",
+        "endTime": "00:03"
+      },
+      {
+        "toStationName": "文冲",
+        "lineCn": "五号线",
+        "startTime": "06:14",
+        "stationName": "广州火车站",
+        "endTime": "23:41",
+        "mergeSTId": 363
+      },
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:16",
+        "stationName": "广州火车站",
+        "endTime": "23:37"
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:14",
+        "stationName": "广州火车站",
+        "endTime": "23:11"
+      }
+    ],
+    "广州白云站": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "十二号线",
+        "startTime": "06:09",
+        "stationName": "广州白云站",
+        "endTime": "23:48"
+      },
+      {
+        "toStationName": "广州体育馆",
+        "lineCn": "十二号线",
+        "startTime": "06:10",
+        "stationName": "广州白云站",
+        "endTime": "23:10"
+      }
+    ],
+    "广隆": [
+      {
+        "toStationName": "黄村",
+        "lineCn": "四号线",
+        "startTime": "06:11",
+        "stationName": "广隆",
+        "endTime": "22:41"
+      },
+      {
+        "toStationName": "南沙客运港",
+        "lineCn": "四号线",
+        "startTime": "06:12",
+        "stationName": "广隆",
+        "endTime": "00:15"
+      }
+    ],
+    "庆盛（南沙北站）": [
+      {
+        "toStationName": "黄村",
+        "lineCn": "四号线",
+        "startTime": "06:08",
+        "stationName": "庆盛（南沙北站）",
+        "endTime": "22:58"
+      },
+      {
+        "toStationName": "南沙客运港",
+        "lineCn": "四号线",
+        "startTime": "06:00",
+        "stationName": "庆盛（南沙北站）",
+        "endTime": "23:57"
+      }
+    ],
+    "庙头": [
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:08",
+        "stationName": "庙头",
+        "endTime": "22:48"
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:10",
+        "stationName": "庙头",
+        "endTime": "23:59"
+      }
+    ],
+    "张槎": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:11",
+        "stationName": "张槎",
+        "endTime": "23:11"
+      },
+      {
+        "toStationName": "南庄",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:17",
+        "stationName": "张槎",
+        "endTime": "00:01"
+      }
+    ],
+    "彩虹桥": [
+      {
+        "toStationName": "万胜围",
+        "lineCn": "八号线",
+        "startTime": "06:20",
+        "stationName": "彩虹桥",
+        "endTime": "23:20"
+      },
+      {
+        "toStationName": "滘心",
+        "lineCn": "八号线",
+        "startTime": "06:08",
+        "stationName": "彩虹桥",
+        "endTime": "23:35"
+      },
+      {
+        "toStationName": "中山八(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:13",
+        "stationName": "彩虹桥",
+        "endTime": "23:36",
+        "mergeSTId": 109
+      },
+      {
+        "toStationName": "中山八(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:13",
+        "stationName": "彩虹桥",
+        "endTime": "22:21"
+      },
+      {
+        "toStationName": "流花(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:18",
+        "stationName": "彩虹桥",
+        "endTime": "22:18"
+      },
+      {
+        "toStationName": "流花(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:18",
+        "stationName": "彩虹桥",
+        "endTime": "23:33",
+        "mergeSTId": 449
+      }
+    ],
+    "彭边": [
+      {
+        "toStationName": "东风",
+        "lineCn": "十四号线",
+        "startTime": "06:11",
+        "stationName": "彭边",
+        "endTime": "23:02"
+      },
+      {
+        "toStationName": "乐嘉路",
+        "lineCn": "十四号线",
+        "startTime": "06:01",
+        "stationName": "彭边",
+        "endTime": "23:29"
+      }
+    ],
+    "文冲": [
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:00",
+        "stationName": "文冲",
+        "endTime": "22:55"
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:16",
+        "stationName": "文冲",
+        "endTime": "23:54"
+      }
+    ],
+    "文化公园": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:10",
+        "stationName": "文化公园",
+        "endTime": "23:43"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:14",
+        "stationName": "文化公园",
+        "endTime": "23:04"
+      },
+      {
+        "toStationName": "万胜围",
+        "lineCn": "八号线",
+        "startTime": "06:09",
+        "stationName": "文化公园",
+        "endTime": "23:27"
+      },
+      {
+        "toStationName": "滘心",
+        "lineCn": "八号线",
+        "startTime": "06:03",
+        "stationName": "文化公园",
+        "endTime": "23:28"
+      }
+    ],
+    "新南": [
+      {
+        "toStationName": "新和",
+        "lineCn": "十四号线(知识城)",
+        "startTime": "06:18",
+        "stationName": "新南",
+        "endTime": "23:08"
+      },
+      {
+        "toStationName": "镇龙",
+        "lineCn": "十四号线(知识城)",
+        "startTime": "06:16",
+        "stationName": "新南",
+        "endTime": "23:11"
+      }
+    ],
+    "新和": [
+      {
+        "toStationName": "镇龙",
+        "lineCn": "十四号线(知识城)",
+        "startTime": "06:10",
+        "stationName": "新和",
+        "endTime": "23:05"
+      },
+      {
+        "toStationName": "东风",
+        "lineCn": "十四号线",
+        "startTime": "06:04",
+        "stationName": "新和",
+        "endTime": "23:34"
+      },
+      {
+        "toStationName": "乐嘉路",
+        "lineCn": "十四号线",
+        "startTime": "06:02",
+        "stationName": "新和",
+        "endTime": "22:57"
+      }
+    ],
+    "新城东": [
+      {
+        "toStationName": "沥滘",
+        "lineCn": "广佛线",
+        "startTime": "06:00",
+        "stationName": "新城东",
+        "endTime": "22:30"
+      }
+    ],
+    "新塘": [
+      {
+        "toStationName": "新沙",
+        "lineCn": "十三号线",
+        "startTime": "06:14",
+        "stationName": "新塘",
+        "endTime": "23:50"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "十三号线",
+        "startTime": "06:05",
+        "stationName": "新塘",
+        "endTime": "22:35"
+      }
+    ],
+    "新市墟": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "十二号线",
+        "startTime": "06:04",
+        "stationName": "新市墟",
+        "endTime": "23:43"
+      },
+      {
+        "toStationName": "广州体育馆",
+        "lineCn": "十二号线",
+        "startTime": "06:14",
+        "stationName": "新市墟",
+        "endTime": "23:14"
+      },
+      {
+        "toStationName": "东风",
+        "lineCn": "十四号线",
+        "startTime": "06:03",
+        "stationName": "新市墟",
+        "endTime": "22:53"
+      },
+      {
+        "toStationName": "乐嘉路",
+        "lineCn": "十四号线",
+        "startTime": "06:09",
+        "stationName": "新市墟",
+        "endTime": "23:38"
+      }
+    ],
+    "新沙": [
+      {
+        "toStationName": "天河公园",
+        "lineCn": "十三号线",
+        "startTime": "06:00",
+        "stationName": "新沙",
+        "endTime": "22:30"
+      }
+    ],
+    "新港东": [
+      {
+        "toStationName": "万胜围",
+        "lineCn": "八号线",
+        "startTime": "06:21",
+        "stationName": "新港东",
+        "endTime": "23:52"
+      },
+      {
+        "toStationName": "滘心",
+        "lineCn": "八号线",
+        "startTime": "06:14",
+        "stationName": "新港东",
+        "endTime": "23:03"
+      }
+    ],
+    "新造": [
+      {
+        "toStationName": "黄村",
+        "lineCn": "四号线",
+        "startTime": "06:00",
+        "stationName": "新造",
+        "endTime": "23:20"
+      },
+      {
+        "toStationName": "南沙客运港",
+        "lineCn": "四号线",
+        "startTime": "06:15",
+        "stationName": "新造",
+        "endTime": "23:35"
+      }
+    ],
+    "旺村": [
+      {
+        "toStationName": "新和",
+        "lineCn": "十四号线(知识城)",
+        "startTime": "06:07",
+        "stationName": "旺村",
+        "endTime": "22:57"
+      },
+      {
+        "toStationName": "镇龙",
+        "lineCn": "十四号线(知识城)",
+        "startTime": "06:26",
+        "stationName": "旺村",
+        "endTime": "23:21"
+      }
+    ],
+    "昌岗": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "二号线",
+        "startTime": "06:24",
+        "stationName": "昌岗",
+        "endTime": "00:06"
+      },
+      {
+        "toStationName": "嘉禾望岗",
+        "lineCn": "二号线",
+        "startTime": "06:12",
+        "stationName": "昌岗",
+        "endTime": "23:49"
+      },
+      {
+        "toStationName": "万胜围",
+        "lineCn": "八号线",
+        "startTime": "06:18",
+        "stationName": "昌岗",
+        "endTime": "23:36"
+      },
+      {
+        "toStationName": "滘心",
+        "lineCn": "八号线",
+        "startTime": "06:13",
+        "stationName": "昌岗",
+        "endTime": "23:18"
+      }
+    ],
+    "晓港": [
+      {
+        "toStationName": "万胜围",
+        "lineCn": "八号线",
+        "startTime": "06:08",
+        "stationName": "晓港",
+        "endTime": "23:38"
+      },
+      {
+        "toStationName": "滘心",
+        "lineCn": "八号线",
+        "startTime": "06:11",
+        "stationName": "晓港",
+        "endTime": "23:16"
+      }
+    ],
+    "普君北路": [
+      {
+        "toStationName": "沥滘",
+        "lineCn": "广佛线",
+        "startTime": "06:08",
+        "stationName": "普君北路",
+        "endTime": "22:48"
+      },
+      {
+        "toStationName": "新城东",
+        "lineCn": "广佛线",
+        "startTime": "06:10",
+        "stationName": "普君北路",
+        "endTime": "23:38"
+      }
+    ],
+    "智慧新城": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:09",
+        "stationName": "智慧新城",
+        "endTime": "23:09"
+      },
+      {
+        "toStationName": "南庄",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:19",
+        "stationName": "智慧新城",
+        "endTime": "00:03"
+      }
+    ],
+    "暹岗": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:06",
+        "stationName": "暹岗",
+        "endTime": "22:56"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:16",
+        "stationName": "暹岗",
+        "endTime": "23:52"
+      }
+    ],
+    "朝安": [
+      {
+        "toStationName": "沥滘",
+        "lineCn": "广佛线",
+        "startTime": "06:10",
+        "stationName": "朝安",
+        "endTime": "22:50"
+      },
+      {
+        "toStationName": "新城东",
+        "lineCn": "广佛线",
+        "startTime": "06:07",
+        "stationName": "朝安",
+        "endTime": "23:36"
+      }
+    ],
+    "朱村": [
+      {
+        "toStationName": "增城广场",
+        "lineCn": "二十一号线",
+        "startTime": "06:14",
+        "stationName": "朱村",
+        "endTime": "23:59"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "二十一号线",
+        "startTime": "06:11",
+        "stationName": "朱村",
+        "endTime": "22:46"
+      }
+    ],
+    "机场北（T2）": [
+      {
+        "toStationName": "体育西路",
+        "lineCn": "三北线",
+        "startTime": "06:00",
+        "stationName": "机场北（T2）",
+        "endTime": "23:15"
+      }
+    ],
+    "杨箕": [
+      {
+        "toStationName": "西塱",
+        "lineCn": "一号线",
+        "startTime": "06:16",
+        "stationName": "杨箕",
+        "endTime": "23:36"
+      },
+      {
+        "toStationName": "广州东站",
+        "lineCn": "一号线",
+        "startTime": "06:18",
+        "stationName": "杨箕",
+        "endTime": "23:18"
+      },
+      {
+        "toStationName": "文冲",
+        "lineCn": "五号线",
+        "startTime": "06:16",
+        "stationName": "杨箕",
+        "endTime": "23:52",
+        "mergeSTId": 363
+      },
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:15",
+        "stationName": "杨箕",
+        "endTime": "23:25"
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:16",
+        "stationName": "杨箕",
+        "endTime": "23:23"
+      }
+    ],
+    "杨箕东": [
+      {
+        "toStationName": "西塱",
+        "lineCn": "十号线",
+        "startTime": "06:15",
+        "stationName": "杨箕东",
+        "endTime": "23:35"
+      }
+    ],
+    "板桥": [
+      {
+        "toStationName": "美的大道",
+        "lineCn": "七号线",
+        "startTime": "06:05",
+        "stationName": "板桥",
+        "endTime": "23:22"
+      },
+      {
+        "toStationName": "姬堂",
+        "lineCn": "七号线",
+        "startTime": "06:10",
+        "stationName": "板桥",
+        "endTime": "23:53",
+        "mergeSTId": 370
+      },
+      {
+        "toStationName": "燕山",
+        "lineCn": "七号线",
+        "startTime": "06:10",
+        "stationName": "板桥",
+        "endTime": "23:28"
+      }
+    ],
+    "林和西": [
+      {
+        "toStationName": "体育西路",
+        "lineCn": "三北线",
+        "startTime": "06:02",
+        "stationName": "林和西",
+        "endTime": "23:53"
+      },
+      {
+        "toStationName": "机场北（T2）",
+        "lineCn": "三北线",
+        "startTime": "06:02",
+        "stationName": "林和西",
+        "endTime": "23:32"
+      },
+      {
+        "toStationName": "广州塔",
+        "lineCn": "APM",
+        "startTime": "07:00",
+        "stationName": "林和西",
+        "endTime": "23:30"
+      }
+    ],
+    "林岳东": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:26",
+        "stationName": "林岳东",
+        "endTime": "23:39"
+      },
+      {
+        "toStationName": "南庄",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:02",
+        "stationName": "林岳东",
+        "endTime": "23:32"
+      }
+    ],
+    "林岳西": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:24",
+        "stationName": "林岳西",
+        "endTime": "23:37"
+      },
+      {
+        "toStationName": "南庄",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:04",
+        "stationName": "林岳西",
+        "endTime": "23:34"
+      },
+      {
+        "toStationName": "虫雷 岗（有轨）",
+        "lineCn": "南海有轨1号线",
+        "startTime": "06:02",
+        "stationName": "林岳西",
+        "endTime": "22:47"
+      },
+      {
+        "toStationName": "林岳东（有轨）",
+        "lineCn": "南海有轨1号线",
+        "startTime": "06:16",
+        "stationName": "林岳西",
+        "endTime": "23:18"
+      }
+    ],
+    "枫下": [
+      {
+        "toStationName": "新和",
+        "lineCn": "十四号线(知识城)",
+        "startTime": "06:15",
+        "stationName": "枫下",
+        "endTime": "23:05"
+      },
+      {
+        "toStationName": "镇龙",
+        "lineCn": "十四号线(知识城)",
+        "startTime": "06:18",
+        "stationName": "枫下",
+        "endTime": "23:13"
+      }
+    ],
+    "柯木塱": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:06",
+        "stationName": "柯木塱",
+        "endTime": "23:07"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:04",
+        "stationName": "柯木塱",
+        "endTime": "23:41"
+      }
+    ],
+    "桂城": [
+      {
+        "toStationName": "沥滘",
+        "lineCn": "广佛线",
+        "startTime": "06:12",
+        "stationName": "桂城",
+        "endTime": "22:52"
+      },
+      {
+        "toStationName": "新城东",
+        "lineCn": "广佛线",
+        "startTime": "06:05",
+        "stationName": "桂城",
+        "endTime": "23:33"
+      },
+      {
+        "toStationName": "顺德学院站",
+        "lineCn": "佛山地铁3号线",
+        "startTime": "06:16",
+        "stationName": "桂城",
+        "endTime": "23:27"
+      },
+      {
+        "toStationName": "佛山大学",
+        "lineCn": "佛山地铁3号线",
+        "startTime": "06:12",
+        "stationName": "桂城",
+        "endTime": "23:43"
+      }
+    ],
+    "梅花园": [
+      {
+        "toStationName": "体育西路",
+        "lineCn": "三北线",
+        "startTime": "06:14",
+        "stationName": "梅花园",
+        "endTime": "23:45"
+      },
+      {
+        "toStationName": "机场北（T2）",
+        "lineCn": "三北线",
+        "startTime": "06:09",
+        "stationName": "梅花园",
+        "endTime": "23:39"
+      }
+    ],
+    "梓元岗": [
+      {
+        "toStationName": "流花(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:06",
+        "stationName": "梓元岗",
+        "endTime": "23:29",
+        "mergeSTId": 449
+      },
+      {
+        "toStationName": "中医药大学(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:03",
+        "stationName": "梓元岗",
+        "endTime": "23:40",
+        "mergeSTId": 447
+      },
+      {
+        "toStationName": "流花(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:06",
+        "stationName": "梓元岗",
+        "endTime": "22:14"
+      },
+      {
+        "toStationName": "中医药大学(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:03",
+        "stationName": "梓元岗",
+        "endTime": "22:25"
+      }
+    ],
+    "棠下": [
+      {
+        "toStationName": "新沙",
+        "lineCn": "十三号线",
+        "startTime": "06:02",
+        "stationName": "棠下",
+        "endTime": "23:16"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "十三号线",
+        "startTime": "06:17",
+        "stationName": "棠下",
+        "endTime": "23:10"
+      }
+    ],
+    "棠东": [
+      {
+        "toStationName": "增城广场",
+        "lineCn": "二十一号线",
+        "startTime": "06:05",
+        "stationName": "棠东",
+        "endTime": "23:08"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "二十一号线",
+        "startTime": "06:18",
+        "stationName": "棠东",
+        "endTime": "23:36"
+      }
+    ],
+    "棠涌": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "十二号线",
+        "startTime": "06:06",
+        "stationName": "棠涌",
+        "endTime": "23:45"
+      },
+      {
+        "toStationName": "广州体育馆",
+        "lineCn": "十二号线",
+        "startTime": "06:12",
+        "stationName": "棠涌",
+        "endTime": "23:12"
+      }
+    ],
+    "棣园": [
+      {
+        "toStationName": "燕岗(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:10",
+        "stationName": "棣园",
+        "endTime": "23:56",
+        "mergeSTId": 157
+      },
+      {
+        "toStationName": "鹤洞东(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:00",
+        "stationName": "棣园",
+        "endTime": "23:14",
+        "mergeSTId": 452
+      },
+      {
+        "toStationName": "燕岗(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:10",
+        "stationName": "棣园",
+        "endTime": "22:41"
+      },
+      {
+        "toStationName": "鹤洞东(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:00",
+        "stationName": "棣园",
+        "endTime": "21:59"
+      }
+    ],
+    "植物园": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:12",
+        "stationName": "植物园",
+        "endTime": "23:12"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:00",
+        "stationName": "植物园",
+        "endTime": "23:35"
+      }
+    ],
+    "横沙": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:24",
+        "stationName": "横沙",
+        "endTime": "23:56"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:01",
+        "stationName": "横沙",
+        "endTime": "22:51"
+      }
+    ],
+    "横沥": [
+      {
+        "toStationName": "冼村",
+        "lineCn": "十八号线",
+        "startTime": "06:04",
+        "stationName": "横沥",
+        "endTime": "22:34"
+      },
+      {
+        "toStationName": "万顷沙",
+        "lineCn": "十八号线",
+        "startTime": "06:17",
+        "stationName": "横沥",
+        "endTime": "23:51"
+      }
+    ],
+    "水西": [
+      {
+        "toStationName": "美的大道",
+        "lineCn": "七号线",
+        "startTime": "06:02",
+        "stationName": "水西",
+        "endTime": "22:46"
+      },
+      {
+        "toStationName": "燕山",
+        "lineCn": "七号线",
+        "startTime": "06:21",
+        "stationName": "水西",
+        "endTime": "00:03"
+      },
+      {
+        "toStationName": "增城广场",
+        "lineCn": "二十一号线",
+        "startTime": "06:05",
+        "stationName": "水西",
+        "endTime": "23:29"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "二十一号线",
+        "startTime": "06:10",
+        "stationName": "水西",
+        "endTime": "23:16"
+      }
+    ],
+    "永泰": [
+      {
+        "toStationName": "体育西路",
+        "lineCn": "三北线",
+        "startTime": "06:04",
+        "stationName": "永泰",
+        "endTime": "23:37"
+      },
+      {
+        "toStationName": "机场北（T2）",
+        "lineCn": "三北线",
+        "startTime": "06:18",
+        "stationName": "永泰",
+        "endTime": "23:47"
+      }
+    ],
+    "汉溪长隆": [
+      {
+        "toStationName": "天河客运站",
+        "lineCn": "三号线",
+        "startTime": "06:08",
+        "stationName": "汉溪长隆",
+        "endTime": "23:04"
+      },
+      {
+        "toStationName": "海傍",
+        "lineCn": "三号线",
+        "startTime": "06:06",
+        "stationName": "汉溪长隆",
+        "endTime": "00:04"
+      },
+      {
+        "toStationName": "美的大道",
+        "lineCn": "七号线",
+        "startTime": "06:15",
+        "stationName": "汉溪长隆",
+        "endTime": "23:32"
+      },
+      {
+        "toStationName": "姬堂",
+        "lineCn": "七号线",
+        "startTime": "06:00",
+        "stationName": "汉溪长隆",
+        "endTime": "23:42",
+        "mergeSTId": 370
+      },
+      {
+        "toStationName": "燕山",
+        "lineCn": "七号线",
+        "startTime": "06:00",
+        "stationName": "汉溪长隆",
+        "endTime": "23:17"
+      }
+    ],
+    "江南西": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "二号线",
+        "startTime": "06:22",
+        "stationName": "江南西",
+        "endTime": "00:04"
+      },
+      {
+        "toStationName": "嘉禾望岗",
+        "lineCn": "二号线",
+        "startTime": "06:14",
+        "stationName": "江南西",
+        "endTime": "23:51"
+      }
+    ],
+    "江夏": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "二号线",
+        "startTime": "06:05",
+        "stationName": "江夏",
+        "endTime": "23:38"
+      },
+      {
+        "toStationName": "嘉禾望岗",
+        "lineCn": "二号线",
+        "startTime": "06:21",
+        "stationName": "江夏",
+        "endTime": "00:14"
+      }
+    ],
+    "江泰路": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "二号线",
+        "startTime": "06:26",
+        "stationName": "江泰路",
+        "endTime": "00:07"
+      },
+      {
+        "toStationName": "嘉禾望岗",
+        "lineCn": "二号线",
+        "startTime": "06:10",
+        "stationName": "江泰路",
+        "endTime": "23:47"
+      },
+      {
+        "toStationName": "五凤(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:00",
+        "stationName": "江泰路",
+        "endTime": "22:45"
+      },
+      {
+        "toStationName": "燕岗(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:10",
+        "stationName": "江泰路",
+        "endTime": "21:55"
+      },
+      {
+        "toStationName": "五凤(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:00",
+        "stationName": "江泰路",
+        "endTime": "00:00",
+        "mergeSTId": 454
+      },
+      {
+        "toStationName": "燕岗(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:10",
+        "stationName": "江泰路",
+        "endTime": "23:10",
+        "mergeSTId": 157
+      }
+    ],
+    "汤村": [
+      {
+        "toStationName": "新和",
+        "lineCn": "十四号线(知识城)",
+        "startTime": "06:04",
+        "stationName": "汤村",
+        "endTime": "22:54"
+      },
+      {
+        "toStationName": "镇龙",
+        "lineCn": "十四号线(知识城)",
+        "startTime": "06:29",
+        "stationName": "汤村",
+        "endTime": "23:24"
+      }
+    ],
+    "沙园": [
+      {
+        "toStationName": "万胜围",
+        "lineCn": "八号线",
+        "startTime": "06:14",
+        "stationName": "沙园",
+        "endTime": "23:33"
+      },
+      {
+        "toStationName": "滘心",
+        "lineCn": "八号线",
+        "startTime": "06:17",
+        "stationName": "沙园",
+        "endTime": "23:22"
+      },
+      {
+        "toStationName": "沥滘",
+        "lineCn": "广佛线",
+        "startTime": "06:17",
+        "stationName": "沙园",
+        "endTime": "23:19"
+      },
+      {
+        "toStationName": "新城东",
+        "lineCn": "广佛线",
+        "startTime": "06:10",
+        "stationName": "沙园",
+        "endTime": "23:08"
+      }
+    ],
+    "沙岗": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:16",
+        "stationName": "沙岗",
+        "endTime": "23:16"
+      },
+      {
+        "toStationName": "南庄",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:12",
+        "stationName": "沙岗",
+        "endTime": "23:56"
+      }
+    ],
+    "沙村": [
+      {
+        "toStationName": "新沙",
+        "lineCn": "十三号线",
+        "startTime": "06:09",
+        "stationName": "沙村",
+        "endTime": "23:44"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "十三号线",
+        "startTime": "06:11",
+        "stationName": "沙村",
+        "endTime": "22:41"
+      }
+    ],
+    "沙河": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:18",
+        "stationName": "沙河",
+        "endTime": "23:24"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:16",
+        "stationName": "沙河",
+        "endTime": "23:24"
+      },
+      {
+        "toStationName": "云台花园(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:19",
+        "stationName": "沙河",
+        "endTime": "22:04"
+      },
+      {
+        "toStationName": "广州东站(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:13",
+        "stationName": "沙河",
+        "endTime": "22:35"
+      },
+      {
+        "toStationName": "云台花园(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:19",
+        "stationName": "沙河",
+        "endTime": "23:19",
+        "mergeSTId": 445
+      },
+      {
+        "toStationName": "广州东站(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:13",
+        "stationName": "沙河",
+        "endTime": "23:50",
+        "mergeSTId": 62
+      }
+    ],
+    "沙河顶": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:20",
+        "stationName": "沙河顶",
+        "endTime": "23:25"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:14",
+        "stationName": "沙河顶",
+        "endTime": "23:22"
+      }
+    ],
+    "沙涌": [
+      {
+        "toStationName": "鹤洞东(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:05",
+        "stationName": "沙涌",
+        "endTime": "22:36"
+      },
+      {
+        "toStationName": "大冲口(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:04",
+        "stationName": "沙涌",
+        "endTime": "22:04"
+      },
+      {
+        "toStationName": "鹤洞东(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:05",
+        "stationName": "沙涌",
+        "endTime": "23:51",
+        "mergeSTId": 452
+      },
+      {
+        "toStationName": "大冲口(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:04",
+        "stationName": "沙涌",
+        "endTime": "23:19",
+        "mergeSTId": 451
+      },
+      {
+        "toStationName": "沥滘",
+        "lineCn": "广佛线",
+        "startTime": "06:14",
+        "stationName": "沙涌",
+        "endTime": "23:16"
+      },
+      {
+        "toStationName": "新城东",
+        "lineCn": "广佛线",
+        "startTime": "06:12",
+        "stationName": "沙涌",
+        "endTime": "23:10"
+      }
+    ],
+    "沙溪": [
+      {
+        "toStationName": "冼村",
+        "lineCn": "十八号线",
+        "startTime": "06:10",
+        "stationName": "沙溪",
+        "endTime": "22:58"
+      },
+      {
+        "toStationName": "万顷沙",
+        "lineCn": "十八号线",
+        "startTime": "06:18",
+        "stationName": "沙溪",
+        "endTime": "23:27"
+      }
+    ],
+    "沙贝": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:22",
+        "stationName": "沙贝",
+        "endTime": "23:55"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:02",
+        "stationName": "沙贝",
+        "endTime": "22:52"
+      }
+    ],
+    "沥滘": [
+      {
+        "toStationName": "天河客运站",
+        "lineCn": "三号线",
+        "startTime": "06:02",
+        "stationName": "沥滘",
+        "endTime": "23:12"
+      },
+      {
+        "toStationName": "海傍",
+        "lineCn": "三号线",
+        "startTime": "06:25",
+        "stationName": "沥滘",
+        "endTime": "23:55"
+      },
+      {
+        "toStationName": "新城东",
+        "lineCn": "广佛线",
+        "startTime": "06:00",
+        "stationName": "沥滘",
+        "endTime": "23:00"
+      }
+    ],
+    "河沙": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:19",
+        "stationName": "河沙",
+        "endTime": "23:52"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:05",
+        "stationName": "河沙",
+        "endTime": "22:55"
+      }
+    ],
+    "洛溪": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "二号线",
+        "startTime": "06:18",
+        "stationName": "洛溪",
+        "endTime": "00:15"
+      },
+      {
+        "toStationName": "嘉禾望岗",
+        "lineCn": "二号线",
+        "startTime": "06:10",
+        "stationName": "洛溪",
+        "endTime": "23:39"
+      }
+    ],
+    "流花": [
+      {
+        "toStationName": "彩虹桥(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:10",
+        "stationName": "流花",
+        "endTime": "23:33",
+        "mergeSTId": 331
+      },
+      {
+        "toStationName": "梓元岗(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:00",
+        "stationName": "流花",
+        "endTime": "23:36",
+        "mergeSTId": 448
+      },
+      {
+        "toStationName": "彩虹桥(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:10",
+        "stationName": "流花",
+        "endTime": "22:18"
+      },
+      {
+        "toStationName": "梓元岗(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:00",
+        "stationName": "流花",
+        "endTime": "22:21"
+      }
+    ],
+    "浔峰岗": [
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:00",
+        "stationName": "浔峰岗",
+        "endTime": "22:50"
+      },
+      {
+        "toStationName": "广州体育馆",
+        "lineCn": "十二号线",
+        "startTime": "06:00",
+        "stationName": "浔峰岗",
+        "endTime": "23:00"
+      }
+    ],
+    "浔峰岗北": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "十二号线",
+        "startTime": "06:18",
+        "stationName": "浔峰岗北",
+        "endTime": "23:57"
+      },
+      {
+        "toStationName": "广州体育馆",
+        "lineCn": "十二号线",
+        "startTime": "06:01",
+        "stationName": "浔峰岗北",
+        "endTime": "23:01"
+      }
+    ],
+    "海傍": [
+      {
+        "toStationName": "天河客运站",
+        "lineCn": "三号线",
+        "startTime": "06:15",
+        "stationName": "海傍",
+        "endTime": "22:45"
+      },
+      {
+        "toStationName": "黄村",
+        "lineCn": "四号线",
+        "startTime": "06:17",
+        "stationName": "海傍",
+        "endTime": "23:08"
+      },
+      {
+        "toStationName": "南沙客运港",
+        "lineCn": "四号线",
+        "startTime": "06:18",
+        "stationName": "海傍",
+        "endTime": "23:47"
+      }
+    ],
+    "海心沙": [
+      {
+        "toStationName": "广州塔",
+        "lineCn": "APM",
+        "startTime": "07:09",
+        "stationName": "海心沙",
+        "endTime": "23:38"
+      },
+      {
+        "toStationName": "林和西",
+        "lineCn": "APM",
+        "startTime": "07:01",
+        "stationName": "海心沙",
+        "endTime": "23:31"
+      }
+    ],
+    "海涌路": [
+      {
+        "toStationName": "天河客运站",
+        "lineCn": "三号线",
+        "startTime": "06:17",
+        "stationName": "海涌路",
+        "endTime": "22:47"
+      },
+      {
+        "toStationName": "海傍",
+        "lineCn": "三号线",
+        "startTime": "06:25",
+        "stationName": "海涌路",
+        "endTime": "00:22"
+      }
+    ],
+    "海珠广场": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "二号线",
+        "startTime": "06:19",
+        "stationName": "海珠广场",
+        "endTime": "00:00"
+      },
+      {
+        "toStationName": "嘉禾望岗",
+        "lineCn": "二号线",
+        "startTime": "06:18",
+        "stationName": "海珠广场",
+        "endTime": "23:55"
+      },
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:07",
+        "stationName": "海珠广场",
+        "endTime": "23:39"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:14",
+        "stationName": "海珠广场",
+        "endTime": "23:08"
+      }
+    ],
+    "淘金": [
+      {
+        "toStationName": "文冲",
+        "lineCn": "五号线",
+        "startTime": "06:10",
+        "stationName": "淘金",
+        "endTime": "23:46",
+        "mergeSTId": 363
+      },
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:11",
+        "stationName": "淘金",
+        "endTime": "23:32"
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:10",
+        "stationName": "淘金",
+        "endTime": "23:16"
+      }
+    ],
+    "深井": [
+      {
+        "toStationName": "美的大道",
+        "lineCn": "七号线",
+        "startTime": "06:28",
+        "stationName": "深井",
+        "endTime": "23:12"
+      },
+      {
+        "toStationName": "姬堂",
+        "lineCn": "七号线",
+        "startTime": "06:20",
+        "stationName": "深井",
+        "endTime": "00:02",
+        "mergeSTId": 370
+      },
+      {
+        "toStationName": "燕山",
+        "lineCn": "七号线",
+        "startTime": "06:20",
+        "stationName": "深井",
+        "endTime": "23:37"
+      }
+    ],
+    "清㘵": [
+      {
+        "toStationName": "高增",
+        "lineCn": "九号线",
+        "startTime": "06:19",
+        "stationName": "清㘵",
+        "endTime": "22:49"
+      },
+      {
+        "toStationName": "飞鹅岭",
+        "lineCn": "九号线",
+        "startTime": "06:12",
+        "stationName": "清㘵",
+        "endTime": "23:21"
+      }
+    ],
+    "清塘": [
+      {
+        "toStationName": "高增",
+        "lineCn": "九号线",
+        "startTime": "06:22",
+        "stationName": "清塘",
+        "endTime": "22:52"
+      },
+      {
+        "toStationName": "飞鹅岭",
+        "lineCn": "九号线",
+        "startTime": "06:09",
+        "stationName": "清塘",
+        "endTime": "23:18"
+      }
+    ],
+    "湖涌": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:03",
+        "stationName": "湖涌",
+        "endTime": "23:03"
+      },
+      {
+        "toStationName": "南庄",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:24",
+        "stationName": "湖涌",
+        "endTime": "00:09"
+      }
+    ],
+    "湾华": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:09",
+        "stationName": "湾华",
+        "endTime": "23:22"
+      },
+      {
+        "toStationName": "南庄",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:19",
+        "stationName": "湾华",
+        "endTime": "23:49"
+      },
+      {
+        "toStationName": "顺德学院站",
+        "lineCn": "佛山地铁3号线",
+        "startTime": "06:07",
+        "stationName": "湾华",
+        "endTime": "23:37"
+      },
+      {
+        "toStationName": "佛山大学",
+        "lineCn": "佛山地铁3号线",
+        "startTime": "06:11",
+        "stationName": "湾华",
+        "endTime": "23:33"
+      }
+    ],
+    "滘口": [
+      {
+        "toStationName": "文冲",
+        "lineCn": "五号线",
+        "startTime": "06:15",
+        "stationName": "滘口",
+        "endTime": "23:30",
+        "mergeSTId": 363
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:15",
+        "stationName": "滘口",
+        "endTime": "23:00"
+      }
+    ],
+    "滘心": [
+      {
+        "toStationName": "万胜围",
+        "lineCn": "八号线",
+        "startTime": "06:00",
+        "stationName": "滘心",
+        "endTime": "23:00"
+      }
+    ],
+    "滨江东路": [
+      {
+        "toStationName": "西塱",
+        "lineCn": "十号线",
+        "startTime": "06:23",
+        "stationName": "滨江东路",
+        "endTime": "23:42"
+      },
+      {
+        "toStationName": "杨箕东",
+        "lineCn": "十号线",
+        "startTime": "06:19",
+        "stationName": "滨江东路",
+        "endTime": "23:18"
+      }
+    ],
+    "潭村": [
+      {
+        "toStationName": "文冲",
+        "lineCn": "五号线",
+        "startTime": "06:09",
+        "stationName": "潭村",
+        "endTime": "00:01",
+        "mergeSTId": 363
+      },
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:14",
+        "stationName": "潭村",
+        "endTime": "23:16"
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:09",
+        "stationName": "潭村",
+        "endTime": "23:32"
+      }
+    ],
+    "澜石": [
+      {
+        "toStationName": "沥滘",
+        "lineCn": "广佛线",
+        "startTime": "06:08",
+        "stationName": "澜石",
+        "endTime": "22:38"
+      },
+      {
+        "toStationName": "新城东",
+        "lineCn": "广佛线",
+        "startTime": "06:21",
+        "stationName": "澜石",
+        "endTime": "23:49"
+      }
+    ],
+    "烈士陵园": [
+      {
+        "toStationName": "西塱",
+        "lineCn": "一号线",
+        "startTime": "06:20",
+        "stationName": "烈士陵园",
+        "endTime": "23:40"
+      },
+      {
+        "toStationName": "广州东站",
+        "lineCn": "一号线",
+        "startTime": "06:14",
+        "stationName": "烈士陵园",
+        "endTime": "23:14"
+      }
+    ],
+    "燕塘": [
+      {
+        "toStationName": "体育西路",
+        "lineCn": "三北线",
+        "startTime": "06:17",
+        "stationName": "燕塘",
+        "endTime": "23:48"
+      },
+      {
+        "toStationName": "机场北（T2）",
+        "lineCn": "三北线",
+        "startTime": "06:07",
+        "stationName": "燕塘",
+        "endTime": "23:36"
+      },
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:14",
+        "stationName": "燕塘",
+        "endTime": "23:20"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:20",
+        "stationName": "燕塘",
+        "endTime": "23:27"
+      }
+    ],
+    "燕山": [
+      {
+        "toStationName": "美的大道",
+        "lineCn": "七号线",
+        "startTime": "06:00",
+        "stationName": "燕山",
+        "endTime": "22:45"
+      }
+    ],
+    "燕岗": [
+      {
+        "toStationName": "江泰路(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:12",
+        "stationName": "燕岗",
+        "endTime": "22:43"
+      },
+      {
+        "toStationName": "棣园(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:12",
+        "stationName": "燕岗",
+        "endTime": "21:57"
+      },
+      {
+        "toStationName": "江泰路(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:12",
+        "stationName": "燕岗",
+        "endTime": "23:58",
+        "mergeSTId": 35
+      },
+      {
+        "toStationName": "棣园(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:12",
+        "stationName": "燕岗",
+        "endTime": "23:12",
+        "mergeSTId": 453
+      },
+      {
+        "toStationName": "沥滘",
+        "lineCn": "广佛线",
+        "startTime": "06:20",
+        "stationName": "燕岗",
+        "endTime": "23:22"
+      },
+      {
+        "toStationName": "新城东",
+        "lineCn": "广佛线",
+        "startTime": "06:07",
+        "stationName": "燕岗",
+        "endTime": "23:06"
+      }
+    ],
+    "猎德": [
+      {
+        "toStationName": "文冲",
+        "lineCn": "五号线",
+        "startTime": "06:08",
+        "stationName": "猎德",
+        "endTime": "23:59",
+        "mergeSTId": 363
+      },
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:10",
+        "stationName": "猎德",
+        "endTime": "23:19"
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:08",
+        "stationName": "猎德",
+        "endTime": "23:29"
+      }
+    ],
+    "珠江新城": [
+      {
+        "toStationName": "天河客运站",
+        "lineCn": "三号线",
+        "startTime": "06:14",
+        "stationName": "珠江新城",
+        "endTime": "23:23"
+      },
+      {
+        "toStationName": "海傍",
+        "lineCn": "三号线",
+        "startTime": "06:14",
+        "stationName": "珠江新城",
+        "endTime": "23:44"
+      },
+      {
+        "toStationName": "文冲",
+        "lineCn": "五号线",
+        "startTime": "06:14",
+        "stationName": "珠江新城",
+        "endTime": "23:56",
+        "mergeSTId": 363
+      },
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:11",
+        "stationName": "珠江新城",
+        "endTime": "23:21"
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:14",
+        "stationName": "珠江新城",
+        "endTime": "23:27"
+      }
+    ],
+    "琶洲": [
+      {
+        "toStationName": "万胜围",
+        "lineCn": "八号线",
+        "startTime": "06:23",
+        "stationName": "琶洲",
+        "endTime": "23:54"
+      },
+      {
+        "toStationName": "滘心",
+        "lineCn": "八号线",
+        "startTime": "06:12",
+        "stationName": "琶洲",
+        "endTime": "23:02"
+      },
+      {
+        "toStationName": "员村(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:02",
+        "stationName": "琶洲",
+        "endTime": "21:47"
+      },
+      {
+        "toStationName": "赤沙(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:11",
+        "stationName": "琶洲",
+        "endTime": "22:53"
+      },
+      {
+        "toStationName": "员村(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:02",
+        "stationName": "琶洲",
+        "endTime": "23:02",
+        "mergeSTId": 99
+      },
+      {
+        "toStationName": "赤沙(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:11",
+        "stationName": "琶洲",
+        "endTime": "00:08",
+        "mergeSTId": 442
+      }
+    ],
+    "番禺广场": [
+      {
+        "toStationName": "天河客运站",
+        "lineCn": "三号线",
+        "startTime": "06:00",
+        "stationName": "番禺广场",
+        "endTime": "22:55"
+      },
+      {
+        "toStationName": "海傍",
+        "lineCn": "三号线",
+        "startTime": "06:16",
+        "stationName": "番禺广场",
+        "endTime": "00:13"
+      },
+      {
+        "toStationName": "冼村",
+        "lineCn": "十八号线",
+        "startTime": "06:00",
+        "stationName": "番禺广场",
+        "endTime": "22:47"
+      },
+      {
+        "toStationName": "万顷沙",
+        "lineCn": "十八号线",
+        "startTime": "06:05",
+        "stationName": "番禺广场",
+        "endTime": "23:38"
+      },
+      {
+        "toStationName": "芳村",
+        "lineCn": "二十二号线",
+        "startTime": "06:00",
+        "stationName": "番禺广场",
+        "endTime": "22:55"
+      }
+    ],
+    "登洲": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:12",
+        "stationName": "登洲",
+        "endTime": "23:25"
+      },
+      {
+        "toStationName": "南庄",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:16",
+        "stationName": "登洲",
+        "endTime": "23:46"
+      }
+    ],
+    "白云东平": [
+      {
+        "toStationName": "东风",
+        "lineCn": "十四号线",
+        "startTime": "06:03",
+        "stationName": "白云东平",
+        "endTime": "23:09"
+      },
+      {
+        "toStationName": "乐嘉路",
+        "lineCn": "十四号线",
+        "startTime": "06:16",
+        "stationName": "白云东平",
+        "endTime": "23:22"
+      }
+    ],
+    "白云公园": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "二号线",
+        "startTime": "06:11",
+        "stationName": "白云公园",
+        "endTime": "23:45"
+      },
+      {
+        "toStationName": "嘉禾望岗",
+        "lineCn": "二号线",
+        "startTime": "06:14",
+        "stationName": "白云公园",
+        "endTime": "00:09"
+      }
+    ],
+    "白云大道北": [
+      {
+        "toStationName": "体育西路",
+        "lineCn": "三北线",
+        "startTime": "06:02",
+        "stationName": "白云大道北",
+        "endTime": "23:35"
+      },
+      {
+        "toStationName": "机场北（T2）",
+        "lineCn": "三北线",
+        "startTime": "06:20",
+        "stationName": "白云大道北",
+        "endTime": "23:49"
+      }
+    ],
+    "白云文化广场": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "二号线",
+        "startTime": "06:09",
+        "stationName": "白云文化广场",
+        "endTime": "23:43"
+      },
+      {
+        "toStationName": "嘉禾望岗",
+        "lineCn": "二号线",
+        "startTime": "06:16",
+        "stationName": "白云文化广场",
+        "endTime": "00:11"
+      },
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "十二号线",
+        "startTime": "06:02",
+        "stationName": "白云文化广场",
+        "endTime": "23:41"
+      },
+      {
+        "toStationName": "广州体育馆",
+        "lineCn": "十二号线",
+        "startTime": "06:17",
+        "stationName": "白云文化广场",
+        "endTime": "23:17"
+      }
+    ],
+    "白江": [
+      {
+        "toStationName": "新沙",
+        "lineCn": "十三号线",
+        "startTime": "06:12",
+        "stationName": "白江",
+        "endTime": "23:48"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "十三号线",
+        "startTime": "06:07",
+        "stationName": "白江",
+        "endTime": "22:37"
+      }
+    ],
+    "知识城": [
+      {
+        "toStationName": "新和",
+        "lineCn": "十四号线(知识城)",
+        "startTime": "06:12",
+        "stationName": "知识城",
+        "endTime": "23:02"
+      },
+      {
+        "toStationName": "镇龙",
+        "lineCn": "十四号线(知识城)",
+        "startTime": "06:21",
+        "stationName": "知识城",
+        "endTime": "23:16"
+      }
+    ],
+    "石井": [
+      {
+        "toStationName": "万胜围",
+        "lineCn": "八号线",
+        "startTime": "06:04",
+        "stationName": "石井",
+        "endTime": "23:04"
+      },
+      {
+        "toStationName": "滘心",
+        "lineCn": "八号线",
+        "startTime": "06:24",
+        "stationName": "石井",
+        "endTime": "23:51"
+      }
+    ],
+    "石围塘": [
+      {
+        "toStationName": "芳村(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:00",
+        "stationName": "石围塘",
+        "endTime": "23:45",
+        "mergeSTId": 5
+      },
+      {
+        "toStationName": "如意坊(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:10",
+        "stationName": "石围塘",
+        "endTime": "23:25",
+        "mergeSTId": 146
+      },
+      {
+        "toStationName": "芳村(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:00",
+        "stationName": "石围塘",
+        "endTime": "22:30"
+      },
+      {
+        "toStationName": "如意坊(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:10",
+        "stationName": "石围塘",
+        "endTime": "22:10"
+      }
+    ],
+    "石壁": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "二号线",
+        "startTime": "06:26",
+        "stationName": "石壁",
+        "endTime": "00:23"
+      },
+      {
+        "toStationName": "嘉禾望岗",
+        "lineCn": "二号线",
+        "startTime": "06:02",
+        "stationName": "石壁",
+        "endTime": "23:31"
+      },
+      {
+        "toStationName": "美的大道",
+        "lineCn": "七号线",
+        "startTime": "06:24",
+        "stationName": "石壁",
+        "endTime": "23:41"
+      },
+      {
+        "toStationName": "姬堂",
+        "lineCn": "七号线",
+        "startTime": "06:02",
+        "stationName": "石壁",
+        "endTime": "23:33",
+        "mergeSTId": 370
+      },
+      {
+        "toStationName": "燕山",
+        "lineCn": "七号线",
+        "startTime": "06:02",
+        "stationName": "石壁",
+        "endTime": "23:08"
+      }
+    ],
+    "石梁": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:06",
+        "stationName": "石梁",
+        "endTime": "23:20"
+      },
+      {
+        "toStationName": "南庄",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:21",
+        "stationName": "石梁",
+        "endTime": "23:51"
+      }
+    ],
+    "石洲": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:21",
+        "stationName": "石洲",
+        "endTime": "23:34"
+      },
+      {
+        "toStationName": "南庄",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:07",
+        "stationName": "石洲",
+        "endTime": "23:37"
+      }
+    ],
+    "石湾": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:13",
+        "stationName": "石湾",
+        "endTime": "23:13"
+      },
+      {
+        "toStationName": "南庄",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:14",
+        "stationName": "石湾",
+        "endTime": "23:58"
+      }
+    ],
+    "石溪": [
+      {
+        "toStationName": "沥滘",
+        "lineCn": "广佛线",
+        "startTime": "06:22",
+        "stationName": "石溪",
+        "endTime": "23:25"
+      },
+      {
+        "toStationName": "新城东",
+        "lineCn": "广佛线",
+        "startTime": "06:05",
+        "stationName": "石溪",
+        "endTime": "23:05"
+      }
+    ],
+    "石潭": [
+      {
+        "toStationName": "万胜围",
+        "lineCn": "八号线",
+        "startTime": "06:09",
+        "stationName": "石潭",
+        "endTime": "23:09"
+      },
+      {
+        "toStationName": "滘心",
+        "lineCn": "八号线",
+        "startTime": "06:19",
+        "stationName": "石潭",
+        "endTime": "23:46"
+      }
+    ],
+    "石牌桥": [
+      {
+        "toStationName": "天河客运站",
+        "lineCn": "三号线",
+        "startTime": "06:20",
+        "stationName": "石牌桥",
+        "endTime": "23:29"
+      },
+      {
+        "toStationName": "海傍",
+        "lineCn": "三号线",
+        "startTime": "06:19",
+        "stationName": "石牌桥",
+        "endTime": "23:39"
+      }
+    ],
+    "石碁": [
+      {
+        "toStationName": "黄村",
+        "lineCn": "四号线",
+        "startTime": "06:20",
+        "stationName": "石碁",
+        "endTime": "23:11"
+      },
+      {
+        "toStationName": "南沙客运港",
+        "lineCn": "四号线",
+        "startTime": "06:16",
+        "stationName": "石碁",
+        "endTime": "23:44"
+      }
+    ],
+    "石碁南": [
+      {
+        "toStationName": "天河客运站",
+        "lineCn": "三号线",
+        "startTime": "06:20",
+        "stationName": "石碁南",
+        "endTime": "22:49"
+      },
+      {
+        "toStationName": "海傍",
+        "lineCn": "三号线",
+        "startTime": "06:22",
+        "stationName": "石碁南",
+        "endTime": "00:20"
+      }
+    ],
+    "磨碟沙": [
+      {
+        "toStationName": "万胜围",
+        "lineCn": "八号线",
+        "startTime": "06:19",
+        "stationName": "磨碟沙",
+        "endTime": "23:49"
+      },
+      {
+        "toStationName": "滘心",
+        "lineCn": "八号线",
+        "startTime": "06:16",
+        "stationName": "磨碟沙",
+        "endTime": "23:06"
+      },
+      {
+        "toStationName": "冼村",
+        "lineCn": "十八号线",
+        "startTime": "06:18",
+        "stationName": "磨碟沙",
+        "endTime": "23:07"
+      },
+      {
+        "toStationName": "万顷沙",
+        "lineCn": "十八号线",
+        "startTime": "06:19",
+        "stationName": "磨碟沙",
+        "endTime": "23:19"
+      }
+    ],
+    "祖庙": [
+      {
+        "toStationName": "沥滘",
+        "lineCn": "广佛线",
+        "startTime": "06:05",
+        "stationName": "祖庙",
+        "endTime": "22:46"
+      },
+      {
+        "toStationName": "新城东",
+        "lineCn": "广佛线",
+        "startTime": "06:11",
+        "stationName": "祖庙",
+        "endTime": "23:40"
+      }
+    ],
+    "神岗": [
+      {
+        "toStationName": "东风",
+        "lineCn": "十四号线",
+        "startTime": "06:13",
+        "stationName": "神岗",
+        "endTime": "23:43"
+      },
+      {
+        "toStationName": "乐嘉路",
+        "lineCn": "十四号线",
+        "startTime": "06:04",
+        "stationName": "神岗",
+        "endTime": "22:48"
+      }
+    ],
+    "神舟路": [
+      {
+        "toStationName": "增城广场",
+        "lineCn": "二十一号线",
+        "startTime": "06:17",
+        "stationName": "神舟路",
+        "endTime": "23:20"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "二十一号线",
+        "startTime": "06:06",
+        "stationName": "神舟路",
+        "endTime": "23:24"
+      }
+    ],
+    "科丰路": [
+      {
+        "toStationName": "美的大道",
+        "lineCn": "七号线",
+        "startTime": "06:08",
+        "stationName": "科丰路",
+        "endTime": "22:52"
+      },
+      {
+        "toStationName": "燕山",
+        "lineCn": "七号线",
+        "startTime": "06:15",
+        "stationName": "科丰路",
+        "endTime": "23:57"
+      }
+    ],
+    "科学城": [
+      {
+        "toStationName": "增城广场",
+        "lineCn": "二十一号线",
+        "startTime": "06:12",
+        "stationName": "科学城",
+        "endTime": "23:23"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "二十一号线",
+        "startTime": "06:04",
+        "stationName": "科学城",
+        "endTime": "23:22"
+      }
+    ],
+    "科韵路": [
+      {
+        "toStationName": "文冲",
+        "lineCn": "五号线",
+        "startTime": "06:14",
+        "stationName": "科韵路",
+        "endTime": "00:06",
+        "mergeSTId": 363
+      },
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:09",
+        "stationName": "科韵路",
+        "endTime": "23:11"
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:14",
+        "stationName": "科韵路",
+        "endTime": "23:37"
+      }
+    ],
+    "竹料": [
+      {
+        "toStationName": "东风",
+        "lineCn": "十四号线",
+        "startTime": "06:15",
+        "stationName": "竹料",
+        "endTime": "23:21"
+      },
+      {
+        "toStationName": "乐嘉路",
+        "lineCn": "十四号线",
+        "startTime": "06:13",
+        "stationName": "竹料",
+        "endTime": "23:09"
+      }
+    ],
+    "红卫": [
+      {
+        "toStationName": "新和",
+        "lineCn": "十四号线(知识城)",
+        "startTime": "06:21",
+        "stationName": "红卫",
+        "endTime": "23:11"
+      },
+      {
+        "toStationName": "镇龙",
+        "lineCn": "十四号线(知识城)",
+        "startTime": "06:12",
+        "stationName": "红卫",
+        "endTime": "23:07"
+      }
+    ],
+    "纪念堂": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "二号线",
+        "startTime": "06:15",
+        "stationName": "纪念堂",
+        "endTime": "23:55"
+      },
+      {
+        "toStationName": "嘉禾望岗",
+        "lineCn": "二号线",
+        "startTime": "06:14",
+        "stationName": "纪念堂",
+        "endTime": "23:59"
+      }
+    ],
+    "绿岛湖": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:06",
+        "stationName": "绿岛湖",
+        "endTime": "23:06"
+      },
+      {
+        "toStationName": "南庄",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:22",
+        "stationName": "绿岛湖",
+        "endTime": "00:06"
+      }
+    ],
+    "美的": [
+      {
+        "toStationName": "美的大道",
+        "lineCn": "七号线",
+        "startTime": "06:24",
+        "stationName": "美的",
+        "endTime": "23:59"
+      },
+      {
+        "toStationName": "姬堂",
+        "lineCn": "七号线",
+        "startTime": "06:06",
+        "stationName": "美的",
+        "endTime": "23:15",
+        "mergeSTId": 370
+      },
+      {
+        "toStationName": "燕山",
+        "lineCn": "七号线",
+        "startTime": "06:06",
+        "stationName": "美的",
+        "endTime": "22:50"
+      }
+    ],
+    "美的大道": [
+      {
+        "toStationName": "姬堂",
+        "lineCn": "七号线",
+        "startTime": "06:00",
+        "stationName": "美的大道",
+        "endTime": "23:10",
+        "mergeSTId": 370
+      },
+      {
+        "toStationName": "燕山",
+        "lineCn": "七号线",
+        "startTime": "06:00",
+        "stationName": "美的大道",
+        "endTime": "22:45"
+      }
+    ],
+    "聚龙": [
+      {
+        "toStationName": "万胜围",
+        "lineCn": "八号线",
+        "startTime": "06:11",
+        "stationName": "聚龙",
+        "endTime": "23:11"
+      },
+      {
+        "toStationName": "滘心",
+        "lineCn": "八号线",
+        "startTime": "06:18",
+        "stationName": "聚龙",
+        "endTime": "23:45"
+      },
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "十二号线",
+        "startTime": "06:12",
+        "stationName": "聚龙",
+        "endTime": "23:51"
+      },
+      {
+        "toStationName": "广州体育馆",
+        "lineCn": "十二号线",
+        "startTime": "06:07",
+        "stationName": "聚龙",
+        "endTime": "23:07"
+      }
+    ],
+    "花卉世界": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:14",
+        "stationName": "花卉世界",
+        "endTime": "23:28"
+      },
+      {
+        "toStationName": "南庄",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:14",
+        "stationName": "花卉世界",
+        "endTime": "23:44"
+      }
+    ],
+    "花围": [
+      {
+        "toStationName": "西塱",
+        "lineCn": "十号线",
+        "startTime": "06:27",
+        "stationName": "花围",
+        "endTime": "23:59"
+      },
+      {
+        "toStationName": "杨箕东",
+        "lineCn": "十号线",
+        "startTime": "06:02",
+        "stationName": "花围",
+        "endTime": "23:02"
+      }
+    ],
+    "花地湾": [
+      {
+        "toStationName": "西塱",
+        "lineCn": "一号线",
+        "startTime": "06:27",
+        "stationName": "花地湾",
+        "endTime": "23:58"
+      },
+      {
+        "toStationName": "广州东站",
+        "lineCn": "一号线",
+        "startTime": "06:04",
+        "stationName": "花地湾",
+        "endTime": "22:58"
+      }
+    ],
+    "花城大道": [
+      {
+        "toStationName": "广州塔",
+        "lineCn": "APM",
+        "startTime": "07:07",
+        "stationName": "花城大道",
+        "endTime": "23:36"
+      },
+      {
+        "toStationName": "林和西",
+        "lineCn": "APM",
+        "startTime": "07:04",
+        "stationName": "花城大道",
+        "endTime": "23:33"
+      }
+    ],
+    "花城路": [
+      {
+        "toStationName": "高增",
+        "lineCn": "九号线",
+        "startTime": "06:07",
+        "stationName": "花城路",
+        "endTime": "22:37"
+      },
+      {
+        "toStationName": "飞鹅岭",
+        "lineCn": "九号线",
+        "startTime": "06:24",
+        "stationName": "花城路",
+        "endTime": "23:33"
+      }
+    ],
+    "花果山公园": [
+      {
+        "toStationName": "高增",
+        "lineCn": "九号线",
+        "startTime": "06:09",
+        "stationName": "花果山公园",
+        "endTime": "22:39"
+      },
+      {
+        "toStationName": "飞鹅岭",
+        "lineCn": "九号线",
+        "startTime": "06:22",
+        "stationName": "花果山公园",
+        "endTime": "23:31"
+      }
+    ],
+    "花都广场": [
+      {
+        "toStationName": "高增",
+        "lineCn": "九号线",
+        "startTime": "06:12",
+        "stationName": "花都广场",
+        "endTime": "22:42"
+      },
+      {
+        "toStationName": "飞鹅岭",
+        "lineCn": "九号线",
+        "startTime": "06:19",
+        "stationName": "花都广场",
+        "endTime": "23:28"
+      }
+    ],
+    "花都汽车城": [
+      {
+        "toStationName": "高增",
+        "lineCn": "九号线",
+        "startTime": "06:02",
+        "stationName": "花都汽车城",
+        "endTime": "22:32"
+      },
+      {
+        "toStationName": "飞鹅岭",
+        "lineCn": "九号线",
+        "startTime": "06:29",
+        "stationName": "花都汽车城",
+        "endTime": "23:38"
+      }
+    ],
+    "芳村": [
+      {
+        "toStationName": "西塱",
+        "lineCn": "一号线",
+        "startTime": "06:25",
+        "stationName": "芳村",
+        "endTime": "23:55"
+      },
+      {
+        "toStationName": "广州东站",
+        "lineCn": "一号线",
+        "startTime": "06:06",
+        "stationName": "芳村",
+        "endTime": "23:00"
+      },
+      {
+        "toStationName": "大冲口(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:01",
+        "stationName": "芳村",
+        "endTime": "22:32"
+      },
+      {
+        "toStationName": "石围塘(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:08",
+        "stationName": "芳村",
+        "endTime": "22:08"
+      },
+      {
+        "toStationName": "大冲口(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:01",
+        "stationName": "芳村",
+        "endTime": "23:47",
+        "mergeSTId": 451
+      },
+      {
+        "toStationName": "石围塘(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:08",
+        "stationName": "芳村",
+        "endTime": "23:23",
+        "mergeSTId": 450
+      },
+      {
+        "toStationName": "番禺广场",
+        "lineCn": "二十二号线",
+        "startTime": "06:00",
+        "stationName": "芳村",
+        "endTime": "23:00"
+      }
+    ],
+    "苏元": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:04",
+        "stationName": "苏元",
+        "endTime": "22:54"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:17",
+        "stationName": "苏元",
+        "endTime": "23:53"
+      },
+      {
+        "toStationName": "增城广场",
+        "lineCn": "二十一号线",
+        "startTime": "06:14",
+        "stationName": "苏元",
+        "endTime": "23:26"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "二十一号线",
+        "startTime": "06:02",
+        "stationName": "苏元",
+        "endTime": "23:19"
+      }
+    ],
+    "莲塘": [
+      {
+        "toStationName": "高增",
+        "lineCn": "九号线",
+        "startTime": "06:17",
+        "stationName": "莲塘",
+        "endTime": "22:47"
+      },
+      {
+        "toStationName": "飞鹅岭",
+        "lineCn": "九号线",
+        "startTime": "06:14",
+        "stationName": "莲塘",
+        "endTime": "23:23"
+      }
+    ],
+    "菊树": [
+      {
+        "toStationName": "沥滘",
+        "lineCn": "广佛线",
+        "startTime": "06:07",
+        "stationName": "菊树",
+        "endTime": "23:08"
+      },
+      {
+        "toStationName": "新城东",
+        "lineCn": "广佛线",
+        "startTime": "06:12",
+        "stationName": "菊树",
+        "endTime": "23:17"
+      }
+    ],
+    "萝岗": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:02",
+        "stationName": "萝岗",
+        "endTime": "22:52"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:20",
+        "stationName": "萝岗",
+        "endTime": "23:56"
+      },
+      {
+        "toStationName": "美的大道",
+        "lineCn": "七号线",
+        "startTime": "06:04",
+        "stationName": "萝岗",
+        "endTime": "22:48"
+      },
+      {
+        "toStationName": "燕山",
+        "lineCn": "七号线",
+        "startTime": "06:18",
+        "stationName": "萝岗",
+        "endTime": "00:00"
+      }
+    ],
+    "萧岗": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "二号线",
+        "startTime": "06:07",
+        "stationName": "萧岗",
+        "endTime": "23:41"
+      },
+      {
+        "toStationName": "嘉禾望岗",
+        "lineCn": "二号线",
+        "startTime": "06:18",
+        "stationName": "萧岗",
+        "endTime": "00:13"
+      }
+    ],
+    "蕉门": [
+      {
+        "toStationName": "黄村",
+        "lineCn": "四号线",
+        "startTime": "06:12",
+        "stationName": "蕉门",
+        "endTime": "22:48"
+      },
+      {
+        "toStationName": "南沙客运港",
+        "lineCn": "四号线",
+        "startTime": "06:09",
+        "stationName": "蕉门",
+        "endTime": "00:07"
+      }
+    ],
+    "虫雷 岗": [
+      {
+        "toStationName": "沥滘",
+        "lineCn": "广佛线",
+        "startTime": "06:16",
+        "stationName": "虫雷 岗",
+        "endTime": "22:56"
+      },
+      {
+        "toStationName": "新城东",
+        "lineCn": "广佛线",
+        "startTime": "06:23",
+        "stationName": "虫雷 岗",
+        "endTime": "23:29"
+      }
+    ],
+    "裕丰围": [
+      {
+        "toStationName": "美的大道",
+        "lineCn": "七号线",
+        "startTime": "06:20",
+        "stationName": "裕丰围",
+        "endTime": "23:04"
+      },
+      {
+        "toStationName": "姬堂",
+        "lineCn": "七号线",
+        "startTime": "06:28",
+        "stationName": "裕丰围",
+        "endTime": "00:10",
+        "mergeSTId": 370
+      },
+      {
+        "toStationName": "燕山",
+        "lineCn": "七号线",
+        "startTime": "06:28",
+        "stationName": "裕丰围",
+        "endTime": "23:45"
+      },
+      {
+        "toStationName": "新沙",
+        "lineCn": "十三号线",
+        "startTime": "06:14",
+        "stationName": "裕丰围",
+        "endTime": "23:29"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "十三号线",
+        "startTime": "06:05",
+        "stationName": "裕丰围",
+        "endTime": "22:57"
+      }
+    ],
+    "西场": [
+      {
+        "toStationName": "文冲",
+        "lineCn": "五号线",
+        "startTime": "06:11",
+        "stationName": "西场",
+        "endTime": "23:36",
+        "mergeSTId": 363
+      },
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:15",
+        "stationName": "西场",
+        "endTime": "23:41"
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:11",
+        "stationName": "西场",
+        "endTime": "23:06"
+      }
+    ],
+    "西塱": [
+      {
+        "toStationName": "广州东站",
+        "lineCn": "一号线",
+        "startTime": "06:00",
+        "stationName": "西塱",
+        "endTime": "22:55"
+      },
+      {
+        "toStationName": "杨箕东",
+        "lineCn": "十号线",
+        "startTime": "06:00",
+        "stationName": "西塱",
+        "endTime": "23:00"
+      },
+      {
+        "toStationName": "芳村",
+        "lineCn": "二十二号线",
+        "startTime": "06:13",
+        "stationName": "西塱",
+        "endTime": "23:19"
+      },
+      {
+        "toStationName": "番禺广场",
+        "lineCn": "二十二号线",
+        "startTime": "06:02",
+        "stationName": "西塱",
+        "endTime": "23:03"
+      },
+      {
+        "toStationName": "沥滘",
+        "lineCn": "广佛线",
+        "startTime": "06:10",
+        "stationName": "西塱",
+        "endTime": "23:11"
+      },
+      {
+        "toStationName": "新城东",
+        "lineCn": "广佛线",
+        "startTime": "06:10",
+        "stationName": "西塱",
+        "endTime": "23:15"
+      }
+    ],
+    "西村": [
+      {
+        "toStationName": "文冲",
+        "lineCn": "五号线",
+        "startTime": "06:12",
+        "stationName": "西村",
+        "endTime": "23:38",
+        "mergeSTId": 363
+      },
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:18",
+        "stationName": "西村",
+        "endTime": "23:39"
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:12",
+        "stationName": "西村",
+        "endTime": "23:08"
+      },
+      {
+        "toStationName": "万胜围",
+        "lineCn": "八号线",
+        "startTime": "06:19",
+        "stationName": "西村",
+        "endTime": "23:19"
+      },
+      {
+        "toStationName": "滘心",
+        "lineCn": "八号线",
+        "startTime": "06:09",
+        "stationName": "西村",
+        "endTime": "23:37"
+      }
+    ],
+    "西洲": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "十二号线",
+        "startTime": "06:14",
+        "stationName": "西洲",
+        "endTime": "23:53"
+      },
+      {
+        "toStationName": "广州体育馆",
+        "lineCn": "十二号线",
+        "startTime": "06:04",
+        "stationName": "西洲",
+        "endTime": "23:04"
+      }
+    ],
+    "西门口": [
+      {
+        "toStationName": "西塱",
+        "lineCn": "一号线",
+        "startTime": "06:17",
+        "stationName": "西门口",
+        "endTime": "23:46"
+      },
+      {
+        "toStationName": "广州东站",
+        "lineCn": "一号线",
+        "startTime": "06:14",
+        "stationName": "西门口",
+        "endTime": "23:08"
+      }
+    ],
+    "谢村": [
+      {
+        "toStationName": "美的大道",
+        "lineCn": "七号线",
+        "startTime": "06:21",
+        "stationName": "谢村",
+        "endTime": "23:38"
+      },
+      {
+        "toStationName": "姬堂",
+        "lineCn": "七号线",
+        "startTime": "06:05",
+        "stationName": "谢村",
+        "endTime": "23:36",
+        "mergeSTId": 370
+      },
+      {
+        "toStationName": "燕山",
+        "lineCn": "七号线",
+        "startTime": "06:05",
+        "stationName": "谢村",
+        "endTime": "23:11"
+      }
+    ],
+    "赤岗": [
+      {
+        "toStationName": "万胜围",
+        "lineCn": "八号线",
+        "startTime": "06:17",
+        "stationName": "赤岗",
+        "endTime": "23:48"
+      },
+      {
+        "toStationName": "滘心",
+        "lineCn": "八号线",
+        "startTime": "06:02",
+        "stationName": "赤岗",
+        "endTime": "23:07"
+      },
+      {
+        "toStationName": "大学城南",
+        "lineCn": "十二号线（二沙岛-大学城南）",
+        "startTime": "06:04",
+        "stationName": "赤岗",
+        "endTime": "23:42"
+      },
+      {
+        "toStationName": "二沙岛",
+        "lineCn": "十二号线（二沙岛-大学城南）",
+        "startTime": "06:16",
+        "stationName": "赤岗",
+        "endTime": "23:16"
+      }
+    ],
+    "赤岗塔": [
+      {
+        "toStationName": "大学城南",
+        "lineCn": "十二号线（二沙岛-大学城南）",
+        "startTime": "06:02",
+        "stationName": "赤岗塔",
+        "endTime": "23:40"
+      },
+      {
+        "toStationName": "二沙岛",
+        "lineCn": "十二号线（二沙岛-大学城南）",
+        "startTime": "06:18",
+        "stationName": "赤岗塔",
+        "endTime": "23:18"
+      }
+    ],
+    "赤沙": [
+      {
+        "toStationName": "琶洲(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:00",
+        "stationName": "赤沙",
+        "endTime": "23:00",
+        "mergeSTId": 121
+      },
+      {
+        "toStationName": "琶洲(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:00",
+        "stationName": "赤沙",
+        "endTime": "21:44"
+      },
+      {
+        "toStationName": "龙潭(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:14",
+        "stationName": "赤沙",
+        "endTime": "22:56"
+      },
+      {
+        "toStationName": "大学城南",
+        "lineCn": "十二号线（二沙岛-大学城南）",
+        "startTime": "06:10",
+        "stationName": "赤沙",
+        "endTime": "23:48"
+      },
+      {
+        "toStationName": "二沙岛",
+        "lineCn": "十二号线（二沙岛-大学城南）",
+        "startTime": "06:10",
+        "stationName": "赤沙",
+        "endTime": "23:10"
+      }
+    ],
+    "赤沙北": [
+      {
+        "toStationName": "大学城南",
+        "lineCn": "十二号线（二沙岛-大学城南）",
+        "startTime": "06:07",
+        "stationName": "赤沙北",
+        "endTime": "23:45"
+      },
+      {
+        "toStationName": "二沙岛",
+        "lineCn": "十二号线（二沙岛-大学城南）",
+        "startTime": "06:14",
+        "stationName": "赤沙北",
+        "endTime": "23:14"
+      }
+    ],
+    "赤草": [
+      {
+        "toStationName": "东风",
+        "lineCn": "十四号线",
+        "startTime": "06:18",
+        "stationName": "赤草",
+        "endTime": "23:48"
+      },
+      {
+        "toStationName": "乐嘉路",
+        "lineCn": "十四号线",
+        "startTime": "06:07",
+        "stationName": "赤草",
+        "endTime": "22:43"
+      }
+    ],
+    "越秀公园": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "二号线",
+        "startTime": "06:13",
+        "stationName": "越秀公园",
+        "endTime": "23:54"
+      },
+      {
+        "toStationName": "嘉禾望岗",
+        "lineCn": "二号线",
+        "startTime": "06:16",
+        "stationName": "越秀公园",
+        "endTime": "00:01"
+      }
+    ],
+    "车陂": [
+      {
+        "toStationName": "黄村",
+        "lineCn": "四号线",
+        "startTime": "06:18",
+        "stationName": "车陂",
+        "endTime": "23:39"
+      },
+      {
+        "toStationName": "南沙客运港",
+        "lineCn": "四号线",
+        "startTime": "06:02",
+        "stationName": "车陂",
+        "endTime": "23:17"
+      },
+      {
+        "toStationName": "新沙",
+        "lineCn": "十三号线",
+        "startTime": "06:04",
+        "stationName": "车陂",
+        "endTime": "23:19"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "十三号线",
+        "startTime": "06:15",
+        "stationName": "车陂",
+        "endTime": "23:07"
+      }
+    ],
+    "车陂南": [
+      {
+        "toStationName": "黄村",
+        "lineCn": "四号线",
+        "startTime": "06:16",
+        "stationName": "车陂南",
+        "endTime": "23:36"
+      },
+      {
+        "toStationName": "南沙客运港",
+        "lineCn": "四号线",
+        "startTime": "06:04",
+        "stationName": "车陂南",
+        "endTime": "23:19"
+      },
+      {
+        "toStationName": "文冲",
+        "lineCn": "五号线",
+        "startTime": "06:16",
+        "stationName": "车陂南",
+        "endTime": "00:08",
+        "mergeSTId": 363
+      },
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:07",
+        "stationName": "车陂南",
+        "endTime": "23:09"
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:16",
+        "stationName": "车陂南",
+        "endTime": "23:39"
+      }
+    ],
+    "逸景路": [
+      {
+        "toStationName": "上涌(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:03",
+        "stationName": "逸景路",
+        "endTime": "00:04",
+        "mergeSTId": 456
+      },
+      {
+        "toStationName": "五凤(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:05",
+        "stationName": "逸景路",
+        "endTime": "23:05",
+        "mergeSTId": 454
+      },
+      {
+        "toStationName": "上涌(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:03",
+        "stationName": "逸景路",
+        "endTime": "22:49"
+      },
+      {
+        "toStationName": "五凤(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:05",
+        "stationName": "逸景路",
+        "endTime": "21:50"
+      }
+    ],
+    "金坑": [
+      {
+        "toStationName": "增城广场",
+        "lineCn": "二十一号线",
+        "startTime": "06:13",
+        "stationName": "金坑",
+        "endTime": "23:38"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "二十一号线",
+        "startTime": "06:18",
+        "stationName": "金坑",
+        "endTime": "23:07"
+      }
+    ],
+    "金峰": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:08",
+        "stationName": "金峰",
+        "endTime": "22:58"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:13",
+        "stationName": "金峰",
+        "endTime": "23:49"
+      }
+    ],
+    "金洲": [
+      {
+        "toStationName": "黄村",
+        "lineCn": "四号线",
+        "startTime": "06:10",
+        "stationName": "金洲",
+        "endTime": "22:45"
+      },
+      {
+        "toStationName": "南沙客运港",
+        "lineCn": "四号线",
+        "startTime": "06:12",
+        "stationName": "金洲",
+        "endTime": "00:10"
+      }
+    ],
+    "金融高新区": [
+      {
+        "toStationName": "沥滘",
+        "lineCn": "广佛线",
+        "startTime": "06:00",
+        "stationName": "金融高新区",
+        "endTime": "23:01"
+      },
+      {
+        "toStationName": "新城东",
+        "lineCn": "广佛线",
+        "startTime": "06:19",
+        "stationName": "金融高新区",
+        "endTime": "23:24"
+      }
+    ],
+    "钟岗": [
+      {
+        "toStationName": "增城广场",
+        "lineCn": "二十一号线",
+        "startTime": "06:23",
+        "stationName": "钟岗",
+        "endTime": "00:08"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "二十一号线",
+        "startTime": "06:02",
+        "stationName": "钟岗",
+        "endTime": "22:37"
+      }
+    ],
+    "钟村": [
+      {
+        "toStationName": "美的大道",
+        "lineCn": "七号线",
+        "startTime": "06:18",
+        "stationName": "钟村",
+        "endTime": "23:35"
+      },
+      {
+        "toStationName": "姬堂",
+        "lineCn": "七号线",
+        "startTime": "06:08",
+        "stationName": "钟村",
+        "endTime": "23:39",
+        "mergeSTId": 370
+      },
+      {
+        "toStationName": "燕山",
+        "lineCn": "七号线",
+        "startTime": "06:08",
+        "stationName": "钟村",
+        "endTime": "23:14"
+      }
+    ],
+    "钟落潭": [
+      {
+        "toStationName": "东风",
+        "lineCn": "十四号线",
+        "startTime": "06:07",
+        "stationName": "钟落潭",
+        "endTime": "23:26"
+      },
+      {
+        "toStationName": "乐嘉路",
+        "lineCn": "十四号线",
+        "startTime": "06:09",
+        "stationName": "钟落潭",
+        "endTime": "23:05"
+      }
+    ],
+    "锦龙": [
+      {
+        "toStationName": "美的大道",
+        "lineCn": "七号线",
+        "startTime": "06:19",
+        "stationName": "锦龙",
+        "endTime": "23:53"
+      },
+      {
+        "toStationName": "姬堂",
+        "lineCn": "七号线",
+        "startTime": "06:11",
+        "stationName": "锦龙",
+        "endTime": "23:20",
+        "mergeSTId": 370
+      },
+      {
+        "toStationName": "燕山",
+        "lineCn": "七号线",
+        "startTime": "06:11",
+        "stationName": "锦龙",
+        "endTime": "22:55"
+      }
+    ],
+    "镇龙": [
+      {
+        "toStationName": "新和",
+        "lineCn": "十四号线(知识城)",
+        "startTime": "06:00",
+        "stationName": "镇龙",
+        "endTime": "22:50"
+      },
+      {
+        "toStationName": "增城广场",
+        "lineCn": "二十一号线",
+        "startTime": "06:12",
+        "stationName": "镇龙",
+        "endTime": "23:46"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "二十一号线",
+        "startTime": "06:09",
+        "stationName": "镇龙",
+        "endTime": "22:59"
+      }
+    ],
+    "镇龙北": [
+      {
+        "toStationName": "新和",
+        "lineCn": "十四号线(知识城)",
+        "startTime": "06:01",
+        "stationName": "镇龙北",
+        "endTime": "22:51"
+      },
+      {
+        "toStationName": "镇龙",
+        "lineCn": "十四号线(知识城)",
+        "startTime": "06:20",
+        "stationName": "镇龙北",
+        "endTime": "23:27"
+      }
+    ],
+    "镇龙西": [
+      {
+        "toStationName": "增城广场",
+        "lineCn": "二十一号线",
+        "startTime": "06:10",
+        "stationName": "镇龙西",
+        "endTime": "23:43"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "二十一号线",
+        "startTime": "06:12",
+        "stationName": "镇龙西",
+        "endTime": "23:02"
+      }
+    ],
+    "长寿路": [
+      {
+        "toStationName": "西塱",
+        "lineCn": "一号线",
+        "startTime": "06:21",
+        "stationName": "长寿路",
+        "endTime": "23:51"
+      },
+      {
+        "toStationName": "广州东站",
+        "lineCn": "一号线",
+        "startTime": "06:10",
+        "stationName": "长寿路",
+        "endTime": "23:04"
+      }
+    ],
+    "长平": [
+      {
+        "toStationName": "增城广场",
+        "lineCn": "二十一号线",
+        "startTime": "06:07",
+        "stationName": "长平",
+        "endTime": "23:32"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "二十一号线",
+        "startTime": "06:08",
+        "stationName": "长平",
+        "endTime": "23:12"
+      }
+    ],
+    "长洲": [
+      {
+        "toStationName": "美的大道",
+        "lineCn": "七号线",
+        "startTime": "06:24",
+        "stationName": "长洲",
+        "endTime": "23:09"
+      },
+      {
+        "toStationName": "姬堂",
+        "lineCn": "七号线",
+        "startTime": "06:23",
+        "stationName": "长洲",
+        "endTime": "00:06",
+        "mergeSTId": 370
+      },
+      {
+        "toStationName": "燕山",
+        "lineCn": "七号线",
+        "startTime": "06:23",
+        "stationName": "长洲",
+        "endTime": "23:41"
+      }
+    ],
+    "长湴": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:10",
+        "stationName": "长湴",
+        "endTime": "23:15"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:26",
+        "stationName": "长湴",
+        "endTime": "23:32"
+      }
+    ],
+    "陈头岗": [
+      {
+        "toStationName": "芳村",
+        "lineCn": "二十二号线",
+        "startTime": "06:05",
+        "stationName": "陈头岗",
+        "endTime": "23:10"
+      },
+      {
+        "toStationName": "番禺广场",
+        "lineCn": "二十二号线",
+        "startTime": "06:00",
+        "stationName": "陈头岗",
+        "endTime": "23:14"
+      }
+    ],
+    "陈家祠": [
+      {
+        "toStationName": "西塱",
+        "lineCn": "一号线",
+        "startTime": "06:19",
+        "stationName": "陈家祠",
+        "endTime": "23:48"
+      },
+      {
+        "toStationName": "广州东站",
+        "lineCn": "一号线",
+        "startTime": "06:12",
+        "stationName": "陈家祠",
+        "endTime": "23:06"
+      },
+      {
+        "toStationName": "万胜围",
+        "lineCn": "八号线",
+        "startTime": "06:23",
+        "stationName": "陈家祠",
+        "endTime": "23:23"
+      },
+      {
+        "toStationName": "滘心",
+        "lineCn": "八号线",
+        "startTime": "06:06",
+        "stationName": "陈家祠",
+        "endTime": "23:32"
+      }
+    ],
+    "陈村": [
+      {
+        "toStationName": "美的大道",
+        "lineCn": "七号线",
+        "startTime": "06:17",
+        "stationName": "陈村",
+        "endTime": "23:51"
+      },
+      {
+        "toStationName": "姬堂",
+        "lineCn": "七号线",
+        "startTime": "06:14",
+        "stationName": "陈村",
+        "endTime": "23:23",
+        "mergeSTId": 370
+      },
+      {
+        "toStationName": "燕山",
+        "lineCn": "七号线",
+        "startTime": "06:14",
+        "stationName": "陈村",
+        "endTime": "22:58"
+      }
+    ],
+    "陈村北": [
+      {
+        "toStationName": "美的大道",
+        "lineCn": "七号线",
+        "startTime": "06:14",
+        "stationName": "陈村北",
+        "endTime": "23:48"
+      },
+      {
+        "toStationName": "姬堂",
+        "lineCn": "七号线",
+        "startTime": "06:16",
+        "stationName": "陈村北",
+        "endTime": "23:26",
+        "mergeSTId": 370
+      },
+      {
+        "toStationName": "燕山",
+        "lineCn": "七号线",
+        "startTime": "06:16",
+        "stationName": "陈村北",
+        "endTime": "23:01"
+      }
+    ],
+    "飞沙角": [
+      {
+        "toStationName": "黄村",
+        "lineCn": "四号线",
+        "startTime": "06:13",
+        "stationName": "飞沙角",
+        "endTime": "22:43"
+      },
+      {
+        "toStationName": "南沙客运港",
+        "lineCn": "四号线",
+        "startTime": "06:15",
+        "stationName": "飞沙角",
+        "endTime": "00:13"
+      }
+    ],
+    "飞翔公园": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "二号线",
+        "startTime": "06:13",
+        "stationName": "飞翔公园",
+        "endTime": "23:47"
+      },
+      {
+        "toStationName": "嘉禾望岗",
+        "lineCn": "二号线",
+        "startTime": "06:12",
+        "stationName": "飞翔公园",
+        "endTime": "00:07"
+      }
+    ],
+    "飞鹅岭": [
+      {
+        "toStationName": "高增",
+        "lineCn": "九号线",
+        "startTime": "06:00",
+        "stationName": "飞鹅岭",
+        "endTime": "22:30"
+      }
+    ],
+    "香雪": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:00",
+        "stationName": "香雪",
+        "endTime": "22:50"
+      }
+    ],
+    "马务": [
+      {
+        "toStationName": "东风",
+        "lineCn": "十四号线",
+        "startTime": "06:05",
+        "stationName": "马务",
+        "endTime": "22:55"
+      },
+      {
+        "toStationName": "乐嘉路",
+        "lineCn": "十四号线",
+        "startTime": "06:07",
+        "stationName": "马务",
+        "endTime": "23:36"
+      }
+    ],
+    "马沥": [
+      {
+        "toStationName": "东风",
+        "lineCn": "十四号线",
+        "startTime": "06:02",
+        "stationName": "马沥",
+        "endTime": "23:31"
+      },
+      {
+        "toStationName": "乐嘉路",
+        "lineCn": "十四号线",
+        "startTime": "06:04",
+        "stationName": "马沥",
+        "endTime": "23:00"
+      }
+    ],
+    "马鞍山公园": [
+      {
+        "toStationName": "高增",
+        "lineCn": "九号线",
+        "startTime": "06:15",
+        "stationName": "马鞍山公园",
+        "endTime": "22:45"
+      },
+      {
+        "toStationName": "飞鹅岭",
+        "lineCn": "九号线",
+        "startTime": "06:16",
+        "stationName": "马鞍山公园",
+        "endTime": "23:25"
+      }
+    ],
+    "高塘石": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:04",
+        "stationName": "高塘石",
+        "endTime": "23:04"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:07",
+        "stationName": "高塘石",
+        "endTime": "23:43"
+      }
+    ],
+    "高增": [
+      {
+        "toStationName": "体育西路",
+        "lineCn": "三北线",
+        "startTime": "06:05",
+        "stationName": "高增",
+        "endTime": "23:19"
+      },
+      {
+        "toStationName": "机场北（T2）",
+        "lineCn": "三北线",
+        "startTime": "06:13",
+        "stationName": "高增",
+        "endTime": "00:05"
+      },
+      {
+        "toStationName": "飞鹅岭",
+        "lineCn": "九号线",
+        "startTime": "06:06",
+        "stationName": "高增",
+        "endTime": "23:15"
+      }
+    ],
+    "魁奇路": [
+      {
+        "toStationName": "沥滘",
+        "lineCn": "广佛线",
+        "startTime": "06:00",
+        "stationName": "魁奇路",
+        "endTime": "22:40"
+      },
+      {
+        "toStationName": "新城东",
+        "lineCn": "广佛线",
+        "startTime": "06:19",
+        "stationName": "魁奇路",
+        "endTime": "23:47"
+      },
+      {
+        "toStationName": "广州南站",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:05",
+        "stationName": "魁奇路",
+        "endTime": "23:18"
+      },
+      {
+        "toStationName": "南庄",
+        "lineCn": "佛山地铁2号线",
+        "startTime": "06:10",
+        "stationName": "魁奇路",
+        "endTime": "23:54"
+      }
+    ],
+    "鱼珠": [
+      {
+        "toStationName": "文冲",
+        "lineCn": "五号线",
+        "startTime": "06:10",
+        "stationName": "鱼珠",
+        "endTime": "00:15",
+        "mergeSTId": 363
+      },
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:05",
+        "stationName": "鱼珠",
+        "endTime": "23:00"
+      },
+      {
+        "toStationName": "黄埔新港",
+        "lineCn": "五号线",
+        "startTime": "06:10",
+        "stationName": "鱼珠",
+        "endTime": "23:47"
+      },
+      {
+        "toStationName": "新沙",
+        "lineCn": "十三号线",
+        "startTime": "06:10",
+        "stationName": "鱼珠",
+        "endTime": "23:25"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "十三号线",
+        "startTime": "06:08",
+        "stationName": "鱼珠",
+        "endTime": "23:00"
+      }
+    ],
+    "鹅掌坦": [
+      {
+        "toStationName": "万胜围",
+        "lineCn": "八号线",
+        "startTime": "06:16",
+        "stationName": "鹅掌坦",
+        "endTime": "23:16"
+      },
+      {
+        "toStationName": "滘心",
+        "lineCn": "八号线",
+        "startTime": "06:12",
+        "stationName": "鹅掌坦",
+        "endTime": "23:39"
+      }
+    ],
+    "鹤洞": [
+      {
+        "toStationName": "沥滘",
+        "lineCn": "广佛线",
+        "startTime": "06:12",
+        "stationName": "鹤洞",
+        "endTime": "23:13"
+      },
+      {
+        "toStationName": "新城东",
+        "lineCn": "广佛线",
+        "startTime": "06:15",
+        "stationName": "鹤洞",
+        "endTime": "23:13"
+      }
+    ],
+    "鹤洞东": [
+      {
+        "toStationName": "棣园(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:07",
+        "stationName": "鹤洞东",
+        "endTime": "23:53",
+        "mergeSTId": 453
+      },
+      {
+        "toStationName": "沙涌(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:02",
+        "stationName": "鹤洞东",
+        "endTime": "23:17",
+        "mergeSTId": 158
+      },
+      {
+        "toStationName": "棣园(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:07",
+        "stationName": "鹤洞东",
+        "endTime": "22:38"
+      },
+      {
+        "toStationName": "沙涌(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:02",
+        "stationName": "鹤洞东",
+        "endTime": "22:02"
+      }
+    ],
+    "鹤边": [
+      {
+        "toStationName": "东风",
+        "lineCn": "十四号线",
+        "startTime": "06:07",
+        "stationName": "鹤边",
+        "endTime": "22:58"
+      },
+      {
+        "toStationName": "乐嘉路",
+        "lineCn": "十四号线",
+        "startTime": "06:05",
+        "stationName": "鹤边",
+        "endTime": "23:33"
+      }
+    ],
+    "鹤龙": [
+      {
+        "toStationName": "东风",
+        "lineCn": "十四号线",
+        "startTime": "06:09",
+        "stationName": "鹤龙",
+        "endTime": "23:00"
+      },
+      {
+        "toStationName": "乐嘉路",
+        "lineCn": "十四号线",
+        "startTime": "06:03",
+        "stationName": "鹤龙",
+        "endTime": "23:31"
+      }
+    ],
+    "鹭江": [
+      {
+        "toStationName": "万胜围",
+        "lineCn": "八号线",
+        "startTime": "06:12",
+        "stationName": "鹭江",
+        "endTime": "23:43"
+      },
+      {
+        "toStationName": "滘心",
+        "lineCn": "八号线",
+        "startTime": "06:06",
+        "stationName": "鹭江",
+        "endTime": "23:12"
+      }
+    ],
+    "黄埔大道": [
+      {
+        "toStationName": "广州塔",
+        "lineCn": "APM",
+        "startTime": "07:04",
+        "stationName": "黄埔大道",
+        "endTime": "23:33"
+      },
+      {
+        "toStationName": "林和西",
+        "lineCn": "APM",
+        "startTime": "07:06",
+        "stationName": "黄埔大道",
+        "endTime": "23:35"
+      }
+    ],
+    "黄埔新港": [
+      {
+        "toStationName": "滘口",
+        "lineCn": "五号线",
+        "startTime": "06:00",
+        "stationName": "黄埔新港",
+        "endTime": "22:40"
+      }
+    ],
+    "黄村": [
+      {
+        "toStationName": "黄村",
+        "lineCn": "四号线",
+        "startTime": "——",
+        "stationName": "黄村",
+        "endTime": "——"
+      },
+      {
+        "toStationName": "南沙客运港",
+        "lineCn": "四号线",
+        "startTime": "06:00",
+        "stationName": "黄村",
+        "endTime": "23:15"
+      },
+      {
+        "toStationName": "增城广场",
+        "lineCn": "二十一号线",
+        "startTime": "06:08",
+        "stationName": "黄村",
+        "endTime": "23:11"
+      },
+      {
+        "toStationName": "天河公园",
+        "lineCn": "二十一号线",
+        "startTime": "06:15",
+        "stationName": "黄村",
+        "endTime": "23:33"
+      }
+    ],
+    "黄沙": [
+      {
+        "toStationName": "西塱",
+        "lineCn": "一号线",
+        "startTime": "06:23",
+        "stationName": "黄沙",
+        "endTime": "23:53"
+      },
+      {
+        "toStationName": "广州东站",
+        "lineCn": "一号线",
+        "startTime": "06:08",
+        "stationName": "黄沙",
+        "endTime": "23:03"
+      },
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:12",
+        "stationName": "黄沙",
+        "endTime": "23:45"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:12",
+        "stationName": "黄沙",
+        "endTime": "23:02"
+      }
+    ],
+    "黄花岗": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:14",
+        "stationName": "黄花岗",
+        "endTime": "23:27"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:12",
+        "stationName": "黄花岗",
+        "endTime": "23:20"
+      }
+    ],
+    "黄边": [
+      {
+        "toStationName": "广州南站",
+        "lineCn": "二号线",
+        "startTime": "06:03",
+        "stationName": "黄边",
+        "endTime": "23:36"
+      },
+      {
+        "toStationName": "嘉禾望岗",
+        "lineCn": "二号线",
+        "startTime": "06:23",
+        "stationName": "黄边",
+        "endTime": "00:16"
+      }
+    ],
+    "黄阁": [
+      {
+        "toStationName": "黄村",
+        "lineCn": "四号线",
+        "startTime": "06:15",
+        "stationName": "黄阁",
+        "endTime": "22:52"
+      },
+      {
+        "toStationName": "南沙客运港",
+        "lineCn": "四号线",
+        "startTime": "06:05",
+        "stationName": "黄阁",
+        "endTime": "00:04"
+      }
+    ],
+    "黄阁汽车城": [
+      {
+        "toStationName": "黄村",
+        "lineCn": "四号线",
+        "startTime": "06:18",
+        "stationName": "黄阁汽车城",
+        "endTime": "22:54"
+      },
+      {
+        "toStationName": "南沙客运港",
+        "lineCn": "四号线",
+        "startTime": "06:03",
+        "stationName": "黄阁汽车城",
+        "endTime": "00:01"
+      }
+    ],
+    "黄陂": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:02",
+        "stationName": "黄陂",
+        "endTime": "23:01"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:10",
+        "stationName": "黄陂",
+        "endTime": "23:46"
+      }
+    ],
+    "龙口西": [
+      {
+        "toStationName": "广州东站(外环-终点龙潭)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:14",
+        "stationName": "龙口西",
+        "endTime": "23:14",
+        "mergeSTId": 62
+      },
+      {
+        "toStationName": "华师(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:00",
+        "stationName": "龙口西",
+        "endTime": "23:56",
+        "mergeSTId": 57
+      },
+      {
+        "toStationName": "广州东站(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:14",
+        "stationName": "龙口西",
+        "endTime": "21:59"
+      },
+      {
+        "toStationName": "华师(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:00",
+        "stationName": "龙口西",
+        "endTime": "22:41"
+      }
+    ],
+    "龙归": [
+      {
+        "toStationName": "体育西路",
+        "lineCn": "三北线",
+        "startTime": "06:13",
+        "stationName": "龙归",
+        "endTime": "23:27"
+      },
+      {
+        "toStationName": "机场北（T2）",
+        "lineCn": "三北线",
+        "startTime": "06:05",
+        "stationName": "龙归",
+        "endTime": "23:57"
+      }
+    ],
+    "龙洞": [
+      {
+        "toStationName": "浔峰岗",
+        "lineCn": "六号线",
+        "startTime": "06:09",
+        "stationName": "龙洞",
+        "endTime": "23:09"
+      },
+      {
+        "toStationName": "香雪",
+        "lineCn": "六号线",
+        "startTime": "06:02",
+        "stationName": "龙洞",
+        "endTime": "23:38"
+      }
+    ],
+    "龙溪": [
+      {
+        "toStationName": "沥滘",
+        "lineCn": "广佛线",
+        "startTime": "06:04",
+        "stationName": "龙溪",
+        "endTime": "23:05"
+      },
+      {
+        "toStationName": "新城东",
+        "lineCn": "广佛线",
+        "startTime": "06:14",
+        "stationName": "龙溪",
+        "endTime": "23:20"
+      }
+    ],
+    "龙潭": [
+      {
+        "toStationName": "赤沙(外环-全程)",
+        "lineCn": "十一号线",
+        "remark": "外环",
+        "startTime": "06:10",
+        "stationName": "龙潭",
+        "endTime": "22:56"
+      },
+      {
+        "toStationName": "大塘(内环-全程)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:00",
+        "stationName": "龙潭",
+        "endTime": "21:44"
+      },
+      {
+        "toStationName": "大塘(内环-终点赤沙)",
+        "lineCn": "十一号线",
+        "remark": "内环",
+        "startTime": "06:00",
+        "stationName": "龙潭",
+        "endTime": "23:00",
+        "mergeSTId": 50
+      },
+      {
+        "toStationName": "冼村",
+        "lineCn": "十八号线",
+        "startTime": "06:14",
+        "stationName": "龙潭",
+        "endTime": "23:03"
+      },
+      {
+        "toStationName": "万顷沙",
+        "lineCn": "十八号线",
+        "startTime": "06:22",
+        "stationName": "龙潭",
+        "endTime": "23:22"
+      }
+    ]
+  }
+}

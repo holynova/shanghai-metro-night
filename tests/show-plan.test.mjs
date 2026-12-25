@@ -50,3 +50,16 @@ test('Beijing film detects morning and evening transition phases across 1001 edg
  assert.deepEqual(computeTransitionPhases('2026-12-22',bj.edges,bj.edgeInfo),plan.phases);
  assert.ok(!plan.events.some(e=>e.minute>plan.phases.plateau.start&&e.minute<plan.phases.plateau.end));
 });
+
+test('Guangzhou film detects morning and evening transition phases across 790 edges',async()=>{
+ const {cities}=await import('../dist/cities.mjs');
+ const gz=cities.guangzhou;
+ const plan=buildShowPlan('2026-12-25',gz.edges,gz.edgeInfo);
+ assert.equal(plan.phases.maxOpen,790);
+ assert.equal(plan.phases.morning.firstOpen,360);
+ assert.equal(plan.phases.morning.allOpen,429);
+ assert.equal(plan.phases.evening.firstClose,1350);
+ assert.equal(plan.phases.evening.allClosed,1463);
+ assert.deepEqual(computeTransitionPhases('2026-12-25',gz.edges,gz.edgeInfo),plan.phases);
+ assert.ok(!plan.events.some(e=>e.minute>plan.phases.plateau.start&&e.minute<plan.phases.plateau.end));
+});
