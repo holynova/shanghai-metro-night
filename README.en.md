@@ -20,7 +20,7 @@
 
 ## Morning Opening & Evening Closing Demo
 
-Network service only changes meaningfully during **morning opening** (first departure to full operation) and **evening closing** (first segment closing to last departure), staying flat across the 15+ daytime hours. **Film mode** fast-forwards over the static daytime plateau to spotlight both transition windows:
+Select **Morning** or **Evening** and press play to watch service start or end across the network. Choose **Full Day** to explore any time on the same timeline.
 
 <p align="center">
   <img src="./assets/demo-transitions.gif" width="100%" alt="Morning opening and evening closing transitions demo">
@@ -40,7 +40,7 @@ Network service only changes meaningfully during **morning opening** (first depa
 
 | Beijing Subway (27 lines · 411 stations) | Guangzhou playback and line log |
 | --- | --- |
-| ![Beijing Subway](./assets/screenshot-beijing.png) | ![Transitions Film](./assets/screenshot-cinema.png) |
+| ![Beijing Subway](./assets/screenshot-beijing.png) | ![Line log](./assets/screenshot-cinema.png) |
 
 <p align="center">
   <img src="./assets/readme/screenshot-mobile.png" width="260" alt="Mobile compact capsule UI with morning/evening/full-day presets, label toggle, and pinch zoom">
@@ -54,8 +54,8 @@ Network service only changes meaningfully during **morning opening** (first depa
 - **Smooth Canvas 2D wavefront sweep**: viewport-sized DPR Canvas animates opening trains sweeping along real curved tracks and closing trains receding from origin, paired with pixel-aligned vector SVG station markers and labels.
 - **Whisper-pill HUD & station label toggle**: clutter-free frosted capsules on both desktop and mobile, one-tap station label show/hide (default on), and **Zen mode** (`Z`) for a pure map canvas.
 - **Natural zoom & auto-fit**: auto-fits the full network on load and city switch; supports mobile two-finger pinch, trackpad pinch / `Ctrl+wheel`, double-click zoom, keyboard `+`/`-`/`0`, and the subtle `− Fit +` zoom capsule.
-- **Transition presets & fast-forward film**: direct **Morning / Evening / Full Day** presets and **Return to Now** on both desktop and mobile, plus **Film mode** skipping the static daytime plateau.
-- **Line log and scrolling captions**: switch between the two during playback or hide them with ×. Each event shows the time and line, with a dot matching the route colour on the map.
+- **Timeline** — Select Morning, Evening or Full Day, then drag, play or pause. Return to Now restores the live clock.
+- **Line log and scrolling captions** — The timeline’s 提示 button cycles from off to a right-side log, then scrolling captions, then off again. Route colours match the map. Switching keeps playback running.
 - **Data freshness & copyable AI update prompt**: visible collection dates and a one-click prompt ([UPDATE_PROMPT.md](./UPDATE_PROMPT.md)) to refresh official timetables and schematics with AI.
 
 ## About the Data
@@ -69,7 +69,7 @@ Network service only changes meaningfully during **morning opening** (first depa
 Requires Node.js and Python 3:
 
 ```bash
-pnpm test     # 52 tests, all passing
+pnpm test     # 53 tests, all passing
 pnpm run build
 pnpm run dev  # open http://localhost:5179 (?city=beijing / ?city=guangzhou)
 ```
@@ -80,7 +80,7 @@ Zero-framework vanilla ES modules + Canvas 2D route sweeps + SVG station labels:
 
 ```
 dist/index.html        Entry: full-screen map + whisper-pill HUD
-dist/app.mjs           Interaction state, pinch/wheel zoom, cinema loop, label toggle
+dist/app.mjs           Interaction state, pinch/wheel zoom, timeline playback, label toggle
 dist/route-canvas.mjs  Viewport Canvas 2D route rendering & wavefront sweep
 dist/cities.mjs        Shanghai / Beijing / Guangzhou city registry
 dist/map-data.mjs      Shanghai 338 stations & 836 directed paths
@@ -88,6 +88,6 @@ dist/official-data.mjs Shanghai 14-line official timetables
 dist/beijing-data.mjs  Beijing 27-line 411-station geometry & timetables
 dist/guangzhou-data.mjs Guangzhou 23-line 333-station geometry & timetables
 dist/schedule.mjs      Timetable, overnight extension, ring & short-working rules
-dist/show-plan.mjs     Transition phase detector & film choreography
-tests/                 52 automated tests
+dist/show-plan.mjs     Time ranges and line events
+tests/                 53 automated tests
 ```
